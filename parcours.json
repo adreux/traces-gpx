@@ -922,5 +922,73 @@
       "Gare la plus proche : Jouy-en-Josas (Transilien V), distance au départ à vérifier.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
     ]
+  },
+  {
+    "id": "bedoin-sainte-colombe",
+    "titre": "Footing de Bédoin à Sainte-Colombe",
+    "zone": "Mont Ventoux : Bédoin (Vaucluse)",
+    "type": "Aller-retour",
+    "teste": true,
+    "teste_le": "2026-11-27",
+    "resume": "Footing facile au pied du Ventoux : de Bédoin vers le hameau de Sainte-Colombe par les petites routes et chemins entre vignes et vergers, avec la vue sur la face sud du Ventoux, puis retour par le même chemin.",
+    "acces": {
+      "voiture": true,
+      "texte": "Train jusqu'à Avignon, puis ≈ 40 km en voiture jusqu'à Bédoin"
+    },
+    "distance_km": 9.3,
+    "dplus_m": 199,
+    "origine": {
+      "type": "personnel"
+    },
+    "gpx": "gpx/2026-11-27_bedoin_sainte-colombe.gpx",
+    "notes": [
+      "Testé le 27 novembre 2026, en footing de reconnaissance. Dénivelé mesuré à la montre."
+    ]
+  },
+  {
+    "id": "chalet-reynard-sommet-bedoin",
+    "titre": "Chalet Reynard → sommet du Ventoux → Bédoin",
+    "zone": "Mont Ventoux : Bédoin (Vaucluse)",
+    "type": "Aller simple, dépose au Chalet Reynard",
+    "teste": true,
+    "teste_le": "2026-11-28",
+    "resume": "Montée du Chalet Reynard au sommet du Ventoux par la route D974 (≈ 6 km, 470 m D+), puis la grande descente jusqu'à Bédoin : la route depuis le sommet, puis du Chalet Reynard un sentier caillouteux, facile au début et très technique sur la fin. ≈ 1 570 m de D−.",
+    "acces": {
+      "voiture": true,
+      "texte": "Dépose au Chalet Reynard (possible toute l'année), arrivée au village de Bédoin"
+    },
+    "distance_km": 27.1,
+    "dplus_m": 471,
+    "origine": {
+      "type": "personnel"
+    },
+    "gpx": "gpx/2026-11-28_chalet-reynard_sommet_bedoin.gpx",
+    "notes": [
+      "Testé le 28 novembre 2026, avec de la neige en haut : la route du sommet peut être enneigée ou verglacée en hiver, et le vent y est très fort (ressenti −14 °C ce jour-là).",
+      "Montée courue en entier en 46 min ; descente du bas en 5'00/km."
+    ]
+  },
+  {
+    "id": "chalet-reynard-bedoin-descente",
+    "titre": "Descente du Chalet Reynard à Bédoin",
+    "zone": "Mont Ventoux : Bédoin (Vaucluse)",
+    "type": "Aller simple en descente, dépose au Chalet Reynard",
+    "teste": true,
+    "teste_le": "2026-11-29",
+    "resume": "Une descente pure, idéale pour travailler la technique : du Chalet Reynard à Bédoin par la D974 puis le sentier caillouteux via Saint-Estève, ≈ 1 100 m de D− (−1 170 m mesurés à la montre).",
+    "acces": {
+      "voiture": true,
+      "texte": "Dépose au Chalet Reynard (possible toute l'année), arrivée au village de Bédoin"
+    },
+    "distance_km": 15.1,
+    "dplus_m": 56,
+    "origine": {
+      "type": "personnel"
+    },
+    "gpx": "gpx/2026-11-29_chalet-reynard_bedoin.gpx",
+    "notes": [
+      "Testé le 29 novembre 2026 sur jambes fatiguées, glace et verglas en haut : 14,35 km en 1 h 05 (4'31/km).",
+      "Dénivelé mesuré à la montre."
+    ]
   }
 ]
