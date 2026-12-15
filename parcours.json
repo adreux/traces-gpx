@@ -990,5 +990,57 @@
       "Testé le 29 novembre 2026 sur jambes fatiguées, glace et verglas en haut : 14,35 km en 1 h 05 (4'31/km).",
       "Dénivelé mesuré à la montre."
     ]
+  },
+  {
+    "id": "trail-des-calanques-2027-en-vau",
+    "titre": "Trail des Calanques 2027, En Vau (50 km)",
+    "zone": "Calanques : Marseille",
+    "type": "Tracé de course",
+    "teste": false,
+    "resume": "Traversée du massif des Calanques de Luminy au parc Pastré : Mont Puget (563 m), descente à la calanque d'En Vau, puis Sugiton, Morgiou, Sormiou et Marseilleveyre. Calcaire, pierriers et descentes jusqu'à la mer.",
+    "acces": {
+      "texte": "Départ à Luminy (métro 2 Rond-Point du Prado puis bus B1, depuis Marseille Saint-Charles), arrivée au parc Pastré (Montredon) : aller simple"
+    },
+    "distance_km": 50.1,
+    "dplus_m": 2806,
+    "origine": {
+      "type": "course",
+      "course": "Trail des Calanques",
+      "organisation": "le Club Alpin Français Marseille Provence",
+      "lien": "https://tracedetrail.fr/fr/trace/367853",
+      "detail": "Parcours officiel 2027 (56 km annoncés, 50 km sur le GPX). GPX partagé sur Trace de Trail par le CAF Marseille Provence (horaires retirés)."
+    },
+    "gpx": "gpx/trail-des-calanques-2027-en-vau.gpx",
+    "notes": [
+      "Course le dimanche 7 février 2027 : 100 coureurs par parcours, bâtons interdits.",
+      "Hors jour de course, le balisage n'est plus en place. Parc national : reste sur les sentiers ; de juin à septembre, l'accès aux massifs peut être fermé selon le risque d'incendie (vérifie la carte de la préfecture la veille).",
+      "Distance et dénivelé affichés par Trace de Trail."
+    ]
+  },
+  {
+    "id": "trail-des-calanques-2027-sugiton",
+    "titre": "Trail des Calanques 2027, Sugiton (34 km)",
+    "zone": "Calanques : Marseille",
+    "type": "Tracé de course",
+    "teste": false,
+    "resume": "De Luminy au parc Pastré par le Mont Puget (563 m), les calanques de Sugiton et de Morgiou, puis Marseilleveyre. Calcaire et descentes techniques jusqu'à la mer.",
+    "acces": {
+      "texte": "Départ à Luminy (métro 2 Rond-Point du Prado puis bus B1, depuis Marseille Saint-Charles), arrivée au parc Pastré (Montredon) : aller simple"
+    },
+    "distance_km": 34.5,
+    "dplus_m": 1799,
+    "origine": {
+      "type": "course",
+      "course": "Trail des Calanques",
+      "organisation": "le Club Alpin Français Marseille Provence",
+      "lien": "https://tracedetrail.fr/fr/trace/367854",
+      "detail": "Parcours officiel 2027 (36 km annoncés, 34,5 km sur le GPX). GPX partagé sur Trace de Trail par le CAF Marseille Provence (horaires retirés)."
+    },
+    "gpx": "gpx/trail-des-calanques-2027-sugiton.gpx",
+    "notes": [
+      "Course le dimanche 7 février 2027 : 100 coureurs par parcours, bâtons interdits.",
+      "Hors jour de course, le balisage n'est plus en place. Parc national : reste sur les sentiers ; de juin à septembre, l'accès aux massifs peut être fermé selon le risque d'incendie (vérifie la carte de la préfecture la veille).",
+      "Distance et dénivelé affichés par Trace de Trail."
+    ]
   }
 ]
