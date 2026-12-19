@@ -7,7 +7,9 @@
   </metadata>
   <trk>
     <name>Entre Plateau et Vallée à Gif</name>
+    <desc>Entre Plateau et Vallée à Gif. Trace + accès en train depuis la gare de Gif-sur-Yvette : 10,5 km · 120 m D+ · 11 m D+/km. Trace seule : 10,4 km · 122 m D+ · 12 m D+/km.</desc>
     <trkseg>
+      <trkpt lat="48.698200" lon="2.136570"><ele>71.2</ele></trkpt>
       <trkpt lat="48.698330" lon="2.136890"><ele>71.2</ele></trkpt>
       <trkpt lat="48.698370" lon="2.137240"><ele>71.3</ele></trkpt>
       <trkpt lat="48.698140" lon="2.137310"><ele>70.5</ele></trkpt>
@@ -273,6 +275,7 @@
       <trkpt lat="48.698460" lon="2.136710"><ele>70.2</ele></trkpt>
       <trkpt lat="48.698450" lon="2.136830"><ele>70.4</ele></trkpt>
       <trkpt lat="48.698330" lon="2.136890"><ele>71.2</ele></trkpt>
+      <trkpt lat="48.698200" lon="2.136570"><ele>71.2</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

@@ -1,21 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="adreux/traces-gpx" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
-    <name>Sentier de l&#x27;aqueduc (Buc)</name>
-    <desc>Sentier de l&#x27;aqueduc (Buc). Itinéraire balisé (FFRandonnée Yvelines). Tracé : © contributeurs OpenStreetMap, licence ODbL. Altitude IGN. Pas encore testé par Amaury Dreux.</desc>
-    <link href="https://yvelines.ffrandonnee.fr/sentier-de-laqueduc/"><text>Sentier de l&#x27;aqueduc (Buc)</text></link>
+    <name>Sentier de l'aqueduc (Buc)</name>
+    <desc>Sentier de l'aqueduc (Buc). Itinéraire balisé (FFRandonnée Yvelines). Tracé : © contributeurs OpenStreetMap, licence ODbL. Altitude IGN. Pas encore testé par Amaury Dreux.</desc>
+    <link href="https://yvelines.ffrandonnee.fr/sentier-de-laqueduc/"><text>Sentier de l'aqueduc (Buc)</text></link>
   </metadata>
   <trk>
-    <name>Sentier de l&#x27;aqueduc (Buc)</name>
+    <name>Sentier de l'aqueduc (Buc)</name>
+    <desc>Sentier de l'aqueduc (Buc). Trace + accès en train depuis la gare de Jouy-en-Josas : 14,0 km · 250 m D+ · 18 m D+/km. Trace seule : 13,9 km · 251 m D+ · 18 m D+/km.</desc>
     <trkseg>
-      <trkpt lat="48.764870" lon="2.167390"><ele>88.3</ele></trkpt>
-      <trkpt lat="48.764880" lon="2.167130"><ele>88.5</ele></trkpt>
-      <trkpt lat="48.764850" lon="2.167090"><ele>88.6</ele></trkpt>
-      <trkpt lat="48.764950" lon="2.165790"><ele>88.9</ele></trkpt>
-      <trkpt lat="48.764920" lon="2.165570"><ele>88.4</ele></trkpt>
-      <trkpt lat="48.764920" lon="2.164850"><ele>89.5</ele></trkpt>
-      <trkpt lat="48.764940" lon="2.164490"><ele>89.5</ele></trkpt>
-      <trkpt lat="48.765030" lon="2.164290"><ele>89.3</ele></trkpt>
+      <trkpt lat="48.764780" lon="2.163950"><ele>88.3</ele></trkpt>
       <trkpt lat="48.764940" lon="2.163700"><ele>89.6</ele></trkpt>
       <trkpt lat="48.765030" lon="2.164290"><ele>89.3</ele></trkpt>
       <trkpt lat="48.764940" lon="2.164490"><ele>89.5</ele></trkpt>
@@ -353,6 +347,15 @@
       <trkpt lat="48.766020" lon="2.167670"><ele>88.5</ele></trkpt>
       <trkpt lat="48.765430" lon="2.167580"><ele>87.5</ele></trkpt>
       <trkpt lat="48.764900" lon="2.167510"><ele>88.3</ele></trkpt>
+      <trkpt lat="48.764880" lon="2.167130"><ele>88.5</ele></trkpt>
+      <trkpt lat="48.764850" lon="2.167090"><ele>88.6</ele></trkpt>
+      <trkpt lat="48.764950" lon="2.165790"><ele>88.9</ele></trkpt>
+      <trkpt lat="48.764920" lon="2.165570"><ele>88.4</ele></trkpt>
+      <trkpt lat="48.764920" lon="2.164850"><ele>89.5</ele></trkpt>
+      <trkpt lat="48.764940" lon="2.164490"><ele>89.5</ele></trkpt>
+      <trkpt lat="48.765030" lon="2.164290"><ele>89.3</ele></trkpt>
+      <trkpt lat="48.764940" lon="2.163700"><ele>89.6</ele></trkpt>
+      <trkpt lat="48.764780" lon="2.163950"><ele>88.3</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

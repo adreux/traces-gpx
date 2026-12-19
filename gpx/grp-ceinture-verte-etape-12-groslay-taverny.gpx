@@ -2,12 +2,16 @@
 <gpx version="1.1" creator="adreux/traces-gpx" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
     <name>GRP Ceinture Verte, étape 12 (Groslay → Taverny)</name>
-    <desc>GRP Ceinture Verte, étape 12 (Groslay → Taverny). Itinéraire balisé (GR de Pays Ceinture verte d&#x27;Île-de-France (balisage FFRandonnée)). Tracé : © contributeurs OpenStreetMap, licence ODbL. Altitude IGN. Pas encore testé par Amaury Dreux.</desc>
+    <desc>GRP Ceinture Verte, étape 12 (Groslay → Taverny). Itinéraire balisé (GR de Pays Ceinture verte d'Île-de-France (balisage FFRandonnée)). Tracé : © contributeurs OpenStreetMap, licence ODbL. Altitude IGN. Pas encore testé par Amaury Dreux.</desc>
     <link href="https://www.openstreetmap.org/relation/17381579"><text>GRP Ceinture Verte, étape 12 (Groslay → Taverny)</text></link>
   </metadata>
   <trk>
     <name>GRP Ceinture Verte, étape 12 (Groslay → Taverny)</name>
+    <desc>GRP Ceinture Verte, étape 12 (Groslay → Taverny). Trace + accès en train depuis la gare de Groslay : 17,1 km · 350 m D+ · 20 m D+/km. Trace seule : 14,5 km · 349 m D+ · 24 m D+/km.</desc>
     <trkseg>
+      <trkpt lat="48.984290" lon="2.353350"><ele>60.0</ele></trkpt>
+      <trkpt lat="48.984230" lon="2.353430"><ele>60.0</ele></trkpt>
+      <trkpt lat="48.985060" lon="2.354880"><ele>61.0</ele></trkpt>
       <trkpt lat="48.985060" lon="2.354880"><ele>60.7</ele></trkpt>
       <trkpt lat="48.985140" lon="2.354770"><ele>58.2</ele></trkpt>
       <trkpt lat="48.985220" lon="2.354930"><ele>58.7</ele></trkpt>
@@ -250,6 +254,18 @@
       <trkpt lat="49.036300" lon="2.251240"><ele>188.3</ele></trkpt>
       <trkpt lat="49.036700" lon="2.249850"><ele>183.6</ele></trkpt>
       <trkpt lat="49.036840" lon="2.249390"><ele>183.5</ele></trkpt>
+      <trkpt lat="49.036840" lon="2.249390"><ele>183.0</ele></trkpt>
+      <trkpt lat="49.027470" lon="2.239900"><ele>138.0</ele></trkpt>
+      <trkpt lat="49.026500" lon="2.237850"><ele>118.0</ele></trkpt>
+      <trkpt lat="49.025400" lon="2.236810"><ele>105.0</ele></trkpt>
+      <trkpt lat="49.025550" lon="2.236350"><ele>103.0</ele></trkpt>
+      <trkpt lat="49.025600" lon="2.235640"><ele>102.0</ele></trkpt>
+      <trkpt lat="49.024280" lon="2.233980"><ele>93.0</ele></trkpt>
+      <trkpt lat="49.023160" lon="2.233090"><ele>88.0</ele></trkpt>
+      <trkpt lat="49.023200" lon="2.232910"><ele>87.0</ele></trkpt>
+      <trkpt lat="49.022140" lon="2.231620"><ele>85.0</ele></trkpt>
+      <trkpt lat="49.021060" lon="2.230820"><ele>83.0</ele></trkpt>
+      <trkpt lat="49.021680" lon="2.229290"><ele>80.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

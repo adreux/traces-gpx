@@ -2,13 +2,37 @@
 <gpx version="1.1" creator="adreux/traces-gpx" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
     <name>Trail de Beaumont, 31 km</name>
-    <desc>Trail de Beaumont, 31 km. Tracé de course : Trail de Beaumont, par l&#x27;association Beaumont Triathlon, avec la mairie de Beaumont-sur-Oise (https://www.traildebeaumont.fr/). Tracé de l&#x27;édition du 10 janvier 2027. D+ recalculé sur l&#x27;altimétrie IGN (600 m annoncés). Pas encore testé par Amaury Dreux.</desc>
+    <desc>Trail de Beaumont, 31 km. Tracé de course : Trail de Beaumont, par l'association Beaumont Triathlon, avec la mairie de Beaumont-sur-Oise (https://www.traildebeaumont.fr/). Tracé de l'édition du 10 janvier 2027. D+ recalculé sur l'altimétrie IGN (600 m annoncés). Pas encore testé par Amaury Dreux.</desc>
     <link href="https://www.traildebeaumont.fr/"><text>Trail de Beaumont, 31 km</text></link>
   </metadata>
   <trk>
     <name>Trail de Beaumont, 31 km</name>
+    <desc>Trail de Beaumont, 31 km. Trace + accès en train depuis la gare de Nointel-Mours : 33,5 km · 775 m D+ · 23 m D+/km. Trace seule : 31,0 km · 769 m D+ · 25 m D+/km.</desc>
     <trkseg>
-      <trkpt lat="49.139290" lon="2.285490"><ele>46.5</ele></trkpt>
+      <trkpt lat="49.132680" lon="2.280450"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.132760" lon="2.280520"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.132420" lon="2.281360"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.132560" lon="2.281710"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.132050" lon="2.282490"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.131250" lon="2.284310"><ele>44.0</ele></trkpt>
+      <trkpt lat="49.130570" lon="2.287520"><ele>46.0</ele></trkpt>
+      <trkpt lat="49.132590" lon="2.286080"><ele>45.0</ele></trkpt>
+      <trkpt lat="49.133630" lon="2.289030"><ele>48.0</ele></trkpt>
+      <trkpt lat="49.134640" lon="2.289380"><ele>48.0</ele></trkpt>
+      <trkpt lat="49.135240" lon="2.289250"><ele>48.0</ele></trkpt>
+      <trkpt lat="49.135240" lon="2.289250"><ele>48.5</ele></trkpt>
+      <trkpt lat="49.136290" lon="2.288780"><ele>47.8</ele></trkpt>
+      <trkpt lat="49.137810" lon="2.288500"><ele>48.5</ele></trkpt>
+      <trkpt lat="49.137730" lon="2.288130"><ele>46.9</ele></trkpt>
+      <trkpt lat="49.137950" lon="2.287890"><ele>46.9</ele></trkpt>
+      <trkpt lat="49.138020" lon="2.287570"><ele>46.9</ele></trkpt>
+      <trkpt lat="49.137990" lon="2.287370"><ele>46.9</ele></trkpt>
+      <trkpt lat="49.137880" lon="2.287070"><ele>46.9</ele></trkpt>
+      <trkpt lat="49.137800" lon="2.286990"><ele>46.9</ele></trkpt>
+      <trkpt lat="49.137590" lon="2.286910"><ele>46.9</ele></trkpt>
+      <trkpt lat="49.137450" lon="2.286970"><ele>46.9</ele></trkpt>
+      <trkpt lat="49.137380" lon="2.286700"><ele>46.8</ele></trkpt>
+      <trkpt lat="49.139280" lon="2.285480"><ele>46.5</ele></trkpt>
       <trkpt lat="49.138410" lon="2.286060"><ele>46.8</ele></trkpt>
       <trkpt lat="49.138820" lon="2.288060"><ele>48.5</ele></trkpt>
       <trkpt lat="49.138910" lon="2.289250"><ele>49.2</ele></trkpt>
@@ -869,18 +893,17 @@
       <trkpt lat="49.135920" lon="2.291640"><ele>52.1</ele></trkpt>
       <trkpt lat="49.135620" lon="2.290010"><ele>49.0</ele></trkpt>
       <trkpt lat="49.135240" lon="2.289250"><ele>48.5</ele></trkpt>
-      <trkpt lat="49.136290" lon="2.288780"><ele>47.8</ele></trkpt>
-      <trkpt lat="49.137810" lon="2.288500"><ele>48.5</ele></trkpt>
-      <trkpt lat="49.137730" lon="2.288130"><ele>46.9</ele></trkpt>
-      <trkpt lat="49.137950" lon="2.287890"><ele>46.9</ele></trkpt>
-      <trkpt lat="49.138020" lon="2.287570"><ele>46.9</ele></trkpt>
-      <trkpt lat="49.137990" lon="2.287370"><ele>46.9</ele></trkpt>
-      <trkpt lat="49.137880" lon="2.287070"><ele>46.9</ele></trkpt>
-      <trkpt lat="49.137800" lon="2.286990"><ele>46.9</ele></trkpt>
-      <trkpt lat="49.137590" lon="2.286910"><ele>46.9</ele></trkpt>
-      <trkpt lat="49.137450" lon="2.286970"><ele>46.9</ele></trkpt>
-      <trkpt lat="49.137380" lon="2.286700"><ele>46.8</ele></trkpt>
-      <trkpt lat="49.139280" lon="2.285480"><ele>46.5</ele></trkpt>
+      <trkpt lat="49.135240" lon="2.289250"><ele>48.0</ele></trkpt>
+      <trkpt lat="49.134640" lon="2.289380"><ele>48.0</ele></trkpt>
+      <trkpt lat="49.133630" lon="2.289030"><ele>48.0</ele></trkpt>
+      <trkpt lat="49.132590" lon="2.286080"><ele>45.0</ele></trkpt>
+      <trkpt lat="49.130570" lon="2.287520"><ele>46.0</ele></trkpt>
+      <trkpt lat="49.131250" lon="2.284310"><ele>44.0</ele></trkpt>
+      <trkpt lat="49.132050" lon="2.282490"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.132560" lon="2.281710"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.132420" lon="2.281360"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.132760" lon="2.280520"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.132680" lon="2.280450"><ele>41.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

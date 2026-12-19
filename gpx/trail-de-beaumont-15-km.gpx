@@ -2,12 +2,25 @@
 <gpx version="1.1" creator="adreux/traces-gpx" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
     <name>Trail de Beaumont, 15 km</name>
-    <desc>Trail de Beaumont, 15 km. Tracé de course : Trail de Beaumont, par l&#x27;association Beaumont Triathlon, avec la mairie de Beaumont-sur-Oise (https://www.traildebeaumont.fr/). Tracé de l&#x27;édition du 10 janvier 2027. D+ recalculé sur l&#x27;altimétrie IGN. Pas encore testé par Amaury Dreux.</desc>
+    <desc>Trail de Beaumont, 15 km. Tracé de course : Trail de Beaumont, par l'association Beaumont Triathlon, avec la mairie de Beaumont-sur-Oise (https://www.traildebeaumont.fr/). Tracé de l'édition du 10 janvier 2027. D+ recalculé sur l'altimétrie IGN. Pas encore testé par Amaury Dreux.</desc>
     <link href="https://www.traildebeaumont.fr/"><text>Trail de Beaumont, 15 km</text></link>
   </metadata>
   <trk>
     <name>Trail de Beaumont, 15 km</name>
+    <desc>Trail de Beaumont, 15 km. Trace + accès en train depuis la gare de Nointel-Mours : 17,7 km · 310 m D+ · 18 m D+/km. Trace seule : 15,9 km · 307 m D+ · 19 m D+/km.</desc>
     <trkseg>
+      <trkpt lat="49.132680" lon="2.280450"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.133090" lon="2.280830"><ele>40.0</ele></trkpt>
+      <trkpt lat="49.133040" lon="2.280960"><ele>40.0</ele></trkpt>
+      <trkpt lat="49.133180" lon="2.281090"><ele>40.0</ele></trkpt>
+      <trkpt lat="49.132980" lon="2.281600"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.133150" lon="2.281710"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.136130" lon="2.282390"><ele>43.0</ele></trkpt>
+      <trkpt lat="49.136930" lon="2.287000"><ele>46.0</ele></trkpt>
+      <trkpt lat="49.136300" lon="2.287430"><ele>46.0</ele></trkpt>
+      <trkpt lat="49.136390" lon="2.287560"><ele>46.3</ele></trkpt>
+      <trkpt lat="49.137300" lon="2.287010"><ele>47.0</ele></trkpt>
+      <trkpt lat="49.137230" lon="2.286780"><ele>46.7</ele></trkpt>
       <trkpt lat="49.139100" lon="2.285610"><ele>46.5</ele></trkpt>
       <trkpt lat="49.138410" lon="2.286060"><ele>46.8</ele></trkpt>
       <trkpt lat="49.138840" lon="2.288250"><ele>48.8</ele></trkpt>
@@ -418,9 +431,15 @@
       <trkpt lat="49.136590" lon="2.288430"><ele>47.1</ele></trkpt>
       <trkpt lat="49.136380" lon="2.287670"><ele>46.3</ele></trkpt>
       <trkpt lat="49.136390" lon="2.287560"><ele>46.3</ele></trkpt>
-      <trkpt lat="49.137300" lon="2.287010"><ele>47.0</ele></trkpt>
-      <trkpt lat="49.137230" lon="2.286780"><ele>46.7</ele></trkpt>
-      <trkpt lat="49.139100" lon="2.285610"><ele>46.5</ele></trkpt>
+      <trkpt lat="49.136300" lon="2.287430"><ele>46.0</ele></trkpt>
+      <trkpt lat="49.136930" lon="2.287000"><ele>46.0</ele></trkpt>
+      <trkpt lat="49.136130" lon="2.282390"><ele>43.0</ele></trkpt>
+      <trkpt lat="49.133150" lon="2.281710"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.132980" lon="2.281600"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.133180" lon="2.281090"><ele>40.0</ele></trkpt>
+      <trkpt lat="49.133040" lon="2.280960"><ele>40.0</ele></trkpt>
+      <trkpt lat="49.133090" lon="2.280830"><ele>40.0</ele></trkpt>
+      <trkpt lat="49.132680" lon="2.280450"><ele>41.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

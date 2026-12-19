@@ -2,13 +2,17 @@
 <gpx version="1.1" creator="adreux/traces-gpx" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
     <name>GRP Ceinture Verte, étape 19 en aller-retour depuis Saint-Nom-la-Bretèche</name>
-    <desc>GRP Ceinture Verte, étape 19 en aller-retour depuis Saint-Nom-la-Bretèche. Itinéraire balisé (GR de Pays Ceinture verte d&#x27;Île-de-France). Tracé : © contributeurs OpenStreetMap, licence ODbL. Altitude IGN. Pas encore testé.</desc>
+    <desc>GRP Ceinture Verte, étape 19 en aller-retour depuis Saint-Nom-la-Bretèche. Itinéraire balisé (GR de Pays Ceinture verte d'Île-de-France). Tracé : © contributeurs OpenStreetMap, licence ODbL. Altitude IGN. Pas encore testé.</desc>
   </metadata>
   <trk>
     <name>GRP Ceinture Verte, étape 19 en aller-retour depuis Saint-Nom-la-Bretèche</name>
+    <desc>GRP Ceinture Verte, étape 19 en aller-retour depuis Saint-Nom-la-Bretèche. Trace + accès en train depuis la gare de Saint-Nom-la-Bretèche - Forêt-De-Marly : 22,3 km · 580 m D+ · 26 m D+/km. Trace seule : 22,0 km · 575 m D+ · 26 m D+/km.</desc>
     <trkseg>
-      <trkpt lat="48.866720" lon="2.050190"><ele>138.1</ele></trkpt>
-      <trkpt lat="48.866700" lon="2.050590"><ele>132.3</ele></trkpt>
+      <trkpt lat="48.867780" lon="2.050840"><ele>130.0</ele></trkpt>
+      <trkpt lat="48.867200" lon="2.050880"><ele>133.0</ele></trkpt>
+      <trkpt lat="48.867230" lon="2.050990"><ele>132.0</ele></trkpt>
+      <trkpt lat="48.866860" lon="2.051200"><ele>134.0</ele></trkpt>
+      <trkpt lat="48.866720" lon="2.051040"><ele>135.0</ele></trkpt>
       <trkpt lat="48.866720" lon="2.051040"><ele>136.6</ele></trkpt>
       <trkpt lat="48.866760" lon="2.051130"><ele>136.4</ele></trkpt>
       <trkpt lat="48.866680" lon="2.051290"><ele>135.9</ele></trkpt>
@@ -490,6 +494,13 @@
       <trkpt lat="48.866720" lon="2.051040"><ele>136.6</ele></trkpt>
       <trkpt lat="48.866700" lon="2.050590"><ele>132.3</ele></trkpt>
       <trkpt lat="48.866720" lon="2.050190"><ele>138.1</ele></trkpt>
+      <trkpt lat="48.866700" lon="2.050590"><ele>132.3</ele></trkpt>
+      <trkpt lat="48.866720" lon="2.051040"><ele>136.6</ele></trkpt>
+      <trkpt lat="48.866720" lon="2.051040"><ele>135.0</ele></trkpt>
+      <trkpt lat="48.866860" lon="2.051200"><ele>134.0</ele></trkpt>
+      <trkpt lat="48.867230" lon="2.050990"><ele>132.0</ele></trkpt>
+      <trkpt lat="48.867200" lon="2.050880"><ele>133.0</ele></trkpt>
+      <trkpt lat="48.867780" lon="2.050840"><ele>130.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

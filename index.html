@@ -4,31 +4,142 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Traces GPX · trail au départ des gares</title>
-  <meta name="description" content="Parcours trail réellement courus, au départ et à l'arrivée d'une gare, accessibles en train depuis Paris. Traces GPX à télécharger.">
+  <meta name="description" content="Parcours trail autour de Paris, au départ et à l'arrivée d'une gare. Recherche par nom, lieu, gare, distance et dénivelé, carte, traces GPX à télécharger.">
+  <meta name="theme-color" content="#26331c">
+  <link rel="preload" as="image" href="assets/photos/hero-ventoux-coucher-pins-2400.webp" media="(min-width: 901px)">
+  <link rel="preload" as="image" href="assets/photos/hero-ventoux-coucher-pins-1280.webp" media="(max-width: 900px)">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-  <div class="wrap">
-    <header class="site">
-      <div class="kicker">Amaury Dreux · prépa Diagonale des Fous 2027</div>
-      <h1>Traces GPX</h1>
-      <p class="lead">Des parcours trail autour de Paris, accessibles en train. Ceux que j'ai courus portent le badge vert ; les autres sont sur ma liste à tester.</p>
-      <ul class="rules">
-        <li><b>Badge vert = testé</b>Les parcours que j'ai courus portent le badge ✓ Testé, avec la date.</li>
-        <li><b>Accès en train</b>Gare et ligne indiquées, de gare à gare quand c'est possible. Sinon, c'est précisé.</li>
-        <li><b>Tracés crédités</b>Course, parc ou fédération : celui qui a tracé le parcours est toujours cité.</li>
-      </ul>
-      <div class="filters" id="filters" role="group" aria-label="Filtrer les parcours"></div>
-    </header>
+<body class="home">
+  <header class="hero">
+    <div class="slides" aria-hidden="true">
+      <div class="slide on" data-img="assets/photos/hero-ventoux-coucher-pins" data-legende="Coucher de soleil dans les pins, mont Ventoux, 28 novembre 2026 · photo Amaury Dreux"></div>
+      <div class="slide" data-img="assets/photos/hero-ventoux-route-enneigee" data-legende="La route du sommet sous la neige, mont Ventoux, 28 novembre 2026 · photo Amaury Dreux"></div>
+      <div class="slide" data-img="assets/photos/lever-soleil-mer-de-nuages" data-legende="Lever de soleil sur la mer de nuages, montagne Pelée (Martinique) · photo Amaury Dreux"></div>
+    </div>
+    <div class="wrap wide" style="width:100%">
+      <div class="topbar">
+        <a class="brand" href="./" aria-label="Traces GPX, accueil">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#fff"/><path d="M5 29 15 14l5 7 4-5 11 13Z" fill="#3f5a2b"/><path d="M15 14l3 4.5-3 1.5-2.6-2.1Z" fill="#e6ebdc"/><path d="M8 33c5-3 9 1 14-2s8-1 11-3" fill="none" stroke="#e2622b" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1 3.4"/></svg>
+          Traces GPX
+        </a>
+        <nav aria-label="Sections"><a href="#parcours">Parcours</a><a href="#bigmap">Carte</a><a href="#a-propos">À propos</a></nav>
+      </div>
+    </div>
+    <div class="hero-inner wrap">
+      <p class="eyebrow">Trail au départ des gares · autour de Paris</p>
+      <h1>Ta prochaine sortie trail, à un train de Paris</h1>
+      <p class="lead">Des parcours en forêt et sur les coteaux, vérifiés gare par gare. Cherche un nom, un lieu ou une ligne, puis télécharge la trace.</p>
+      <div class="search" role="search">
+        <input id="q" type="search" autocomplete="off" spellcheck="false"
+          placeholder="Forêt, ville, gare ou ligne : Marly, Fontainebleau, RER B…"
+          aria-label="Rechercher par nom, lieu, gare ou ligne">
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+        <kbd class="hint" aria-hidden="true">/</kbd>
+      </div>
+      <div class="quick" role="group" aria-label="Filtres rapides">
+        <button class="chip big" data-toggle="gare" aria-pressed="false" title="Départ et arrivée à une gare, avec moins de 3 km d'accès à pied">🚉 De gare à gare <span data-count="gare"></span></button>
+        <button class="chip" data-toggle="teste" aria-pressed="false">✓ Testés <span data-count="teste"></span></button>
+        <button class="chip" data-forme="boucle" aria-pressed="false">Boucles</button>
+        <button class="chip" data-forme="ligne" aria-pressed="false">Aller simple</button>
+        <button class="chip" data-toggle="course" aria-pressed="false">Tracés de course</button>
+      </div>
+    </div>
+    <p class="photo-credit" aria-live="off">Coucher de soleil dans les pins, mont Ventoux, 28 novembre 2026 · photo Amaury Dreux</p>
+  </header>
 
-    <main id="list" aria-live="polite" style="margin-bottom:56px"></main>
+  <div class="wrap wide">
+    <div class="section-head" id="parcours">
+      <div>
+        <h2>Parcours autour de Paris</h2>
+        <p>Survole une fiche pour voir sa trace, ou zoome sur la carte.</p>
+      </div>
+    </div>
 
-    <footer class="site">
-      Traces données à titre indicatif : vérifie l'état des chemins, les accès et les périodes de chasse avant de partir, et respecte les propriétés privées.
-      Parcours testés : distance et dénivelé de la montre (Strava). Autres parcours : calculés sur le tracé (altimétrie IGN).
-      Tracés balisés issus d'OpenStreetMap (© contributeurs OSM, licence ODbL) ; tracés de course : © leurs organisateurs, crédités sur chaque fiche.
-    </footer>
+    <section class="finder" aria-label="Affiner la recherche">
+      <button class="btn ghost more-btn" id="more" type="button">Plus de filtres : distance, D+, gare…</button>
+      <div class="ranges">
+        <div class="range" id="r-dist">
+          <div class="range-head"><label>Distance</label><output></output></div>
+          <div class="dual"><input type="range" data-bound="min" aria-label="Distance minimum"><input type="range" data-bound="max" aria-label="Distance maximum"></div>
+        </div>
+        <div class="range" id="r-dplus">
+          <div class="range-head"><label>Dénivelé positif</label><output></output></div>
+          <div class="dual"><input type="range" data-bound="min" aria-label="Dénivelé minimum"><input type="range" data-bound="max" aria-label="Dénivelé maximum"></div>
+        </div>
+        <div class="range" id="r-acces">
+          <div class="range-head"><label for="acces">Gare la plus proche</label><output></output></div>
+          <input type="range" id="acces" min="0" max="5" step="1" aria-label="Distance maximum à la gare">
+        </div>
+        <div class="selects">
+          <label>Zone<select id="zone"><option value="">Toutes</option></select></label>
+          <label>Ligne<select id="ligne"><option value="">Toutes</option></select></label>
+          <label>Trier<select id="tri">
+            <option value="zone">Par zone</option>
+            <option value="paris">Plus proches de Paris</option>
+            <option value="km-asc">Distance croissante</option>
+            <option value="km-desc">Distance décroissante</option>
+            <option value="dplus-desc">Plus de dénivelé</option>
+            <option value="raideur">Plus raides (D+/km)</option>
+          </select></label>
+        </div>
+      </div>
+      <div class="result-bar">
+        <p id="count" aria-live="polite"></p>
+        <button class="linkish" id="reset" hidden>Tout effacer</button>
+      </div>
+    </section>
+
+    <div class="explore">
+      <div class="map-col">
+        <div id="bigmap" aria-label="Carte des parcours autour de Paris"></div>
+        <div class="map-tools">
+          <label class="check"><input type="checkbox" id="inview"> Lister seulement les parcours visibles sur la carte</label>
+          <ul class="legend">
+            <li><i style="--c:var(--st-gare)"></i>Gare au départ et à l'arrivée</li>
+            <li><i style="--c:var(--st-loin)"></i>Loin des transports (plus de 3 km d'accès à pied)</li>
+            <li><i style="--c:var(--st-voiture)"></i>Hors Île-de-France</li>
+          </ul>
+        </div>
+      </div>
+      <main id="list" aria-live="polite"></main>
+    </div>
+
+    <section class="about-split" id="a-propos">
+      <figure><img src="assets/photos/amaury-sommet-ventoux-900.webp" alt="Amaury au sommet du mont Ventoux enneigé, à 1 910 m" loading="lazy" width="900" height="1125"></figure>
+      <div class="txt">
+        <p class="eyebrow">Prépa Diagonale des Fous 2027</p>
+        <h2>Courir loin, sans voiture</h2>
+        <p>Je prépare la Diagonale des Fous depuis Paris. Ces traces sont mes sorties longues : en forêt, sur les buttes et les coteaux, avec un train pour y aller et un autre pour rentrer.</p>
+        <ul class="rules">
+          <li><i>✓</i><div><b>Badge vert : testé</b><span>Les parcours que j'ai courus portent le badge Testé, avec la date. Les autres sont sur ma liste.</span></div></li>
+          <li><i>🚉</i><div><b>Gares vérifiées sur chaque trace</b><span>Métro, RER, Transilien ou tram. « De gare à gare » : départ et arrivée à moins de 600 m d'une gare. Une boucle compte si elle passe à moins de 600 m d'une gare : on la prend en route.</span></div></li>
+          <li><i>⛰</i><div><b>Difficulté et D+ par km</b><span>Facile, modéré ou difficile, selon la distance et le dénivelé (1 km ≈ 100 m de D+). Le D+ par km donne la raideur moyenne ; chaque fiche détaille la distance par tranche de pente de 5 %.</span></div></li>
+          <li><i>🚶</i><div><b>Loin des transports</b><span>Quand l'accès à pied depuis la gare dépasse 3 km, les deux traces sont proposées : la trace seule et la trace avec l'accès en train.</span></div></li>
+          <li><i>©</i><div><b>Tracés crédités</b><span>Course, parc ou fédération : celui qui a tracé le parcours est toujours cité sur sa fiche.</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="strip" aria-label="Photos de sorties">
+      <figure><img src="assets/photos/buttes-parisis-allee-480.webp" alt="Allée en sous-bois aux couleurs d'automne" loading="lazy" width="480" height="360"><figcaption>Buttes du Parisis, novembre</figcaption></figure>
+      <figure><img src="assets/photos/ventoux-observatoire-480.webp" alt="L'observatoire du mont Ventoux sous la neige" loading="lazy" width="480" height="360"><figcaption>Sommet du Ventoux</figcaption></figure>
+      <figure><img src="assets/photos/bedoin-village-ventoux-480.webp" alt="Le village de Bédoin, le Ventoux enneigé derrière" loading="lazy" width="480" height="600"><figcaption>Arrivée à Bédoin</figcaption></figure>
+      <figure><img src="assets/photos/ventoux-foret-cedres-480.webp" alt="Sentier en forêt de cèdres sur les pentes du Ventoux" loading="lazy" width="480" height="360"><figcaption>Forêt du Ventoux</figcaption></figure>
+      <figure><img src="assets/photos/mer-de-nuages-900.webp" alt="Mer de nuages sous un ciel bleu" loading="lazy" width="900" height="1125"><figcaption>Au-dessus des nuages, Martinique</figcaption></figure>
+    </div>
   </div>
+
+  <footer class="site">
+    <div class="wrap wide">
+      <a class="brand" href="./">Traces GPX</a>
+      <p>Traces données à titre indicatif : vérifie l'état des chemins, les accès et les périodes de chasse avant de partir, et respecte les propriétés privées.</p>
+      <p>Parcours testés : distance et dénivelé de la montre (Strava). Autres parcours : calculés sur le tracé (altimétrie IGN). Tracés balisés issus d'OpenStreetMap (© contributeurs OSM, licence ODbL) ; tracés de course : © leurs organisateurs, crédités sur chaque fiche.</p>
+      <p>Gares et stations : données ouvertes Île-de-France Mobilités. Fonds de carte © IGN – Géoplateforme, OpenStreetMap, OpenTopoMap. Photos : © Amaury Dreux (mont Ventoux, Buttes du Parisis, montagne Pelée) ; photos d'illustration des zones : Wikimedia Commons, auteur et licence sur chaque fiche.</p>
+    </div>
+  </footer>
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
   <script src="assets/app.js"></script>
   <script>renderIndex();</script>
 </body>

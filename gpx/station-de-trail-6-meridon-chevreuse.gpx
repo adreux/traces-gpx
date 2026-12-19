@@ -7,13 +7,13 @@
   </metadata>
   <trk>
     <name>Station de Trail #6 Méridon Chevreuse</name>
+    <desc>Station de Trail #6 Méridon Chevreuse. Trace + accès en train depuis la gare de Bures-sur-Yvette : 32,7 km · 670 m D+ · 20 m D+/km. Trace seule : 32,0 km · 651 m D+ · 20 m D+/km.</desc>
     <trkseg>
-      <trkpt lat="48.697150" lon="2.159130"><ele>62.0</ele></trkpt>
-      <trkpt lat="48.697070" lon="2.159320"><ele>62.4</ele></trkpt>
-      <trkpt lat="48.697010" lon="2.159320"><ele>62.7</ele></trkpt>
-      <trkpt lat="48.696950" lon="2.159430"><ele>63.2</ele></trkpt>
-      <trkpt lat="48.696800" lon="2.160010"><ele>65.9</ele></trkpt>
-      <trkpt lat="48.696640" lon="2.159900"><ele>65.7</ele></trkpt>
+      <trkpt lat="48.696350" lon="2.164250"><ele>83.0</ele></trkpt>
+      <trkpt lat="48.695880" lon="2.162760"><ele>82.0</ele></trkpt>
+      <trkpt lat="48.696160" lon="2.162580"><ele>80.0</ele></trkpt>
+      <trkpt lat="48.695930" lon="2.161970"><ele>79.0</ele></trkpt>
+      <trkpt lat="48.695790" lon="2.160000"><ele>63.0</ele></trkpt>
       <trkpt lat="48.695790" lon="2.160000"><ele>67.6</ele></trkpt>
       <trkpt lat="48.695560" lon="2.160050"><ele>70.2</ele></trkpt>
       <trkpt lat="48.695240" lon="2.159690"><ele>70.7</ele></trkpt>
@@ -730,6 +730,17 @@
       <trkpt lat="48.697610" lon="2.158750"><ele>61.1</ele></trkpt>
       <trkpt lat="48.697190" lon="2.159040"><ele>61.8</ele></trkpt>
       <trkpt lat="48.697150" lon="2.159130"><ele>62.0</ele></trkpt>
+      <trkpt lat="48.697070" lon="2.159320"><ele>62.4</ele></trkpt>
+      <trkpt lat="48.697010" lon="2.159320"><ele>62.7</ele></trkpt>
+      <trkpt lat="48.696950" lon="2.159430"><ele>63.2</ele></trkpt>
+      <trkpt lat="48.696800" lon="2.160010"><ele>65.9</ele></trkpt>
+      <trkpt lat="48.696640" lon="2.159900"><ele>65.7</ele></trkpt>
+      <trkpt lat="48.695790" lon="2.160000"><ele>67.6</ele></trkpt>
+      <trkpt lat="48.695790" lon="2.160000"><ele>63.0</ele></trkpt>
+      <trkpt lat="48.695930" lon="2.161970"><ele>79.0</ele></trkpt>
+      <trkpt lat="48.696160" lon="2.162580"><ele>80.0</ele></trkpt>
+      <trkpt lat="48.695880" lon="2.162760"><ele>82.0</ele></trkpt>
+      <trkpt lat="48.696350" lon="2.164250"><ele>83.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

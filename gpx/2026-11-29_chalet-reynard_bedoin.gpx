@@ -4,7 +4,8 @@
 <wpt lat="44.150470" lon="5.317680"><name>Chalet Reynard</name></wpt>
 <wpt lat="44.115670" lon="5.243460"><name>Saint-Estève</name></wpt>
 <wpt lat="44.123360" lon="5.180520"><name>Bédoin</name></wpt>
-<trk><name>Dim - test descente Chalet Reynard > Bédoin</name><desc>Descente test par la D974, comparer Chalet Reynard > Saint-Estève avec samedi</desc><trkseg>
+<trk><name>Dim - test descente Chalet Reynard > Bédoin</name>
+    <desc>Descente du Chalet Reynard à Bédoin : 15,1 km · 56 m D+ · 4 m D+/km.</desc><trkseg>
 <trkpt lat="44.150470" lon="5.317680"><ele>1411</ele></trkpt>
 <trkpt lat="44.150160" lon="5.317580"><ele>1409</ele></trkpt>
 <trkpt lat="44.149970" lon="5.317490"><ele>1408</ele></trkpt>

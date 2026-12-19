@@ -7,11 +7,10 @@
   </metadata>
   <trk>
     <name>Sentier des côtes de Montbron</name>
+    <desc>Sentier des côtes de Montbron. Trace + accès en train depuis la gare de Petit-Jouy-les-Loges : 11,0 km · 165 m D+ · 15 m D+/km. Trace seule : 10,9 km · 166 m D+ · 15 m D+/km.</desc>
     <trkseg>
-      <trkpt lat="48.770580" lon="2.146450"><ele>99.9</ele></trkpt>
-      <trkpt lat="48.770730" lon="2.146730"><ele>102.8</ele></trkpt>
-      <trkpt lat="48.770750" lon="2.146770"><ele>105.1</ele></trkpt>
-      <trkpt lat="48.770830" lon="2.146900"><ele>103.2</ele></trkpt>
+      <trkpt lat="48.771490" lon="2.147010"><ele>108.0</ele></trkpt>
+      <trkpt lat="48.770940" lon="2.147080"><ele>104.0</ele></trkpt>
       <trkpt lat="48.770940" lon="2.147080"><ele>102.9</ele></trkpt>
       <trkpt lat="48.770850" lon="2.147180"><ele>103.1</ele></trkpt>
       <trkpt lat="48.770870" lon="2.147280"><ele>103.4</ele></trkpt>
@@ -228,6 +227,12 @@
       <trkpt lat="48.769710" lon="2.145020"><ele>96.9</ele></trkpt>
       <trkpt lat="48.770030" lon="2.145430"><ele>97.8</ele></trkpt>
       <trkpt lat="48.770580" lon="2.146450"><ele>99.9</ele></trkpt>
+      <trkpt lat="48.770730" lon="2.146730"><ele>102.8</ele></trkpt>
+      <trkpt lat="48.770750" lon="2.146770"><ele>105.1</ele></trkpt>
+      <trkpt lat="48.770830" lon="2.146900"><ele>103.2</ele></trkpt>
+      <trkpt lat="48.770940" lon="2.147080"><ele>102.9</ele></trkpt>
+      <trkpt lat="48.770940" lon="2.147080"><ele>104.0</ele></trkpt>
+      <trkpt lat="48.771490" lon="2.147010"><ele>108.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

@@ -2,12 +2,46 @@
 <gpx version="1.1" creator="adreux/traces-gpx" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
     <name>Rev7 Trail, 20 km</name>
-    <desc>Rev7 Trail, 20 km. Tracé de course : Rev7 Trail, par l&#x27;organisation du Rev7 Trail (Menucourt) (https://rev7-menucourt.fr/). Tracé de l&#x27;édition du 21 mars 2027. D+ recalculé sur l&#x27;altimétrie IGN (450 m annoncés). Pas encore testé par Amaury Dreux.</desc>
+    <desc>Rev7 Trail, 20 km. Tracé de course : Rev7 Trail, par l'organisation du Rev7 Trail (Menucourt) (https://rev7-menucourt.fr/). Tracé de l'édition du 21 mars 2027. D+ recalculé sur l'altimétrie IGN (450 m annoncés). Pas encore testé par Amaury Dreux.</desc>
     <link href="https://rev7-menucourt.fr/"><text>Rev7 Trail, 20 km</text></link>
   </metadata>
   <trk>
     <name>Rev7 Trail, 20 km</name>
+    <desc>Rev7 Trail, 20 km. Trace + accès en train depuis la gare de Vaux-sur-Seine : 26,8 km · 545 m D+ · 20 m D+/km. Trace seule : 19,6 km · 384 m D+ · 20 m D+/km.</desc>
     <trkseg>
+      <trkpt lat="49.007130" lon="1.963350"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.007060" lon="1.963290"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.007140" lon="1.963070"><ele>41.0</ele></trkpt>
+      <trkpt lat="49.007470" lon="1.963330"><ele>47.0</ele></trkpt>
+      <trkpt lat="49.007470" lon="1.963620"><ele>49.0</ele></trkpt>
+      <trkpt lat="49.008320" lon="1.964010"><ele>76.0</ele></trkpt>
+      <trkpt lat="49.008170" lon="1.964810"><ele>80.0</ele></trkpt>
+      <trkpt lat="49.008890" lon="1.965150"><ele>97.0</ele></trkpt>
+      <trkpt lat="49.010510" lon="1.966720"><ele>102.0</ele></trkpt>
+      <trkpt lat="49.011400" lon="1.964910"><ele>96.0</ele></trkpt>
+      <trkpt lat="49.012130" lon="1.963750"><ele>99.0</ele></trkpt>
+      <trkpt lat="49.012510" lon="1.963700"><ele>100.0</ele></trkpt>
+      <trkpt lat="49.013250" lon="1.963220"><ele>106.0</ele></trkpt>
+      <trkpt lat="49.014710" lon="1.962840"><ele>115.0</ele></trkpt>
+      <trkpt lat="49.016710" lon="1.961290"><ele>129.0</ele></trkpt>
+      <trkpt lat="49.016780" lon="1.959090"><ele>136.0</ele></trkpt>
+      <trkpt lat="49.017160" lon="1.958750"><ele>139.0</ele></trkpt>
+      <trkpt lat="49.017480" lon="1.958530"><ele>142.0</ele></trkpt>
+      <trkpt lat="49.018180" lon="1.958510"><ele>148.0</ele></trkpt>
+      <trkpt lat="49.019270" lon="1.959110"><ele>156.0</ele></trkpt>
+      <trkpt lat="49.019640" lon="1.959150"><ele>158.0</ele></trkpt>
+      <trkpt lat="49.020810" lon="1.958230"><ele>152.0</ele></trkpt>
+      <trkpt lat="49.021020" lon="1.958270"><ele>151.0</ele></trkpt>
+      <trkpt lat="49.021830" lon="1.958750"><ele>148.0</ele></trkpt>
+      <trkpt lat="49.022760" lon="1.959650"><ele>145.0</ele></trkpt>
+      <trkpt lat="49.023110" lon="1.960300"><ele>141.0</ele></trkpt>
+      <trkpt lat="49.023260" lon="1.961410"><ele>140.0</ele></trkpt>
+      <trkpt lat="49.023770" lon="1.961800"><ele>147.0</ele></trkpt>
+      <trkpt lat="49.024620" lon="1.963310"><ele>148.0</ele></trkpt>
+      <trkpt lat="49.025510" lon="1.964300"><ele>149.0</ele></trkpt>
+      <trkpt lat="49.026100" lon="1.966590"><ele>137.0</ele></trkpt>
+      <trkpt lat="49.026880" lon="1.968200"><ele>124.0</ele></trkpt>
+      <trkpt lat="49.027590" lon="1.970910"><ele>114.0</ele></trkpt>
       <trkpt lat="49.027590" lon="1.970910"><ele>114.0</ele></trkpt>
       <trkpt lat="49.027060" lon="1.968730"><ele>120.5</ele></trkpt>
       <trkpt lat="49.026700" lon="1.967690"><ele>126.5</ele></trkpt>
@@ -250,6 +284,60 @@
       <trkpt lat="49.030530" lon="1.980190"><ele>99.5</ele></trkpt>
       <trkpt lat="49.030290" lon="1.979160"><ele>99.6</ele></trkpt>
       <trkpt lat="49.029570" lon="1.979520"><ele>99.6</ele></trkpt>
+      <trkpt lat="49.029570" lon="1.979520"><ele>100.0</ele></trkpt>
+      <trkpt lat="49.029180" lon="1.979710"><ele>100.0</ele></trkpt>
+      <trkpt lat="49.029270" lon="1.980160"><ele>100.0</ele></trkpt>
+      <trkpt lat="49.029180" lon="1.980180"><ele>101.0</ele></trkpt>
+      <trkpt lat="49.029050" lon="1.979840"><ele>102.0</ele></trkpt>
+      <trkpt lat="49.029050" lon="1.979430"><ele>103.0</ele></trkpt>
+      <trkpt lat="49.028840" lon="1.979480"><ele>104.0</ele></trkpt>
+      <trkpt lat="49.029280" lon="1.981300"><ele>103.0</ele></trkpt>
+      <trkpt lat="49.029330" lon="1.981680"><ele>104.0</ele></trkpt>
+      <trkpt lat="49.029220" lon="1.982030"><ele>104.0</ele></trkpt>
+      <trkpt lat="49.029400" lon="1.982320"><ele>105.0</ele></trkpt>
+      <trkpt lat="49.029680" lon="1.982200"><ele>106.0</ele></trkpt>
+      <trkpt lat="49.029760" lon="1.982730"><ele>107.0</ele></trkpt>
+      <trkpt lat="49.030070" lon="1.982790"><ele>107.0</ele></trkpt>
+      <trkpt lat="49.030560" lon="1.985370"><ele>113.0</ele></trkpt>
+      <trkpt lat="49.030380" lon="1.986100"><ele>115.0</ele></trkpt>
+      <trkpt lat="49.030880" lon="1.986760"><ele>118.0</ele></trkpt>
+      <trkpt lat="49.030200" lon="1.988150"><ele>117.0</ele></trkpt>
+      <trkpt lat="49.030100" lon="1.988150"><ele>117.0</ele></trkpt>
+      <trkpt lat="49.030360" lon="1.988580"><ele>119.0</ele></trkpt>
+      <trkpt lat="49.030940" lon="1.988830"><ele>118.0</ele></trkpt>
+      <trkpt lat="49.030940" lon="1.989300"><ele>119.0</ele></trkpt>
+      <trkpt lat="49.031740" lon="1.989950"><ele>115.0</ele></trkpt>
+      <trkpt lat="49.031500" lon="1.990280"><ele>116.0</ele></trkpt>
+      <trkpt lat="49.031510" lon="1.990870"><ele>115.0</ele></trkpt>
+      <trkpt lat="49.031410" lon="1.991060"><ele>116.0</ele></trkpt>
+      <trkpt lat="49.032400" lon="1.991700"><ele>112.0</ele></trkpt>
+      <trkpt lat="49.033650" lon="1.992120"><ele>115.0</ele></trkpt>
+      <trkpt lat="49.033990" lon="1.992400"><ele>116.0</ele></trkpt>
+      <trkpt lat="49.034030" lon="1.992850"><ele>116.0</ele></trkpt>
+      <trkpt lat="49.034450" lon="1.992890"><ele>117.0</ele></trkpt>
+      <trkpt lat="49.034830" lon="1.993120"><ele>118.0</ele></trkpt>
+      <trkpt lat="49.037550" lon="1.995480"><ele>128.0</ele></trkpt>
+      <trkpt lat="49.037730" lon="1.995940"><ele>129.0</ele></trkpt>
+      <trkpt lat="49.037950" lon="1.996020"><ele>129.0</ele></trkpt>
+      <trkpt lat="49.038040" lon="1.995720"><ele>128.0</ele></trkpt>
+      <trkpt lat="49.040940" lon="1.997150"><ele>121.0</ele></trkpt>
+      <trkpt lat="49.041010" lon="1.997820"><ele>121.0</ele></trkpt>
+      <trkpt lat="49.041670" lon="1.999460"><ele>120.0</ele></trkpt>
+      <trkpt lat="49.042470" lon="2.000970"><ele>119.0</ele></trkpt>
+      <trkpt lat="49.043120" lon="2.001650"><ele>117.0</ele></trkpt>
+      <trkpt lat="49.044150" lon="2.002220"><ele>115.0</ele></trkpt>
+      <trkpt lat="49.044110" lon="2.002450"><ele>115.0</ele></trkpt>
+      <trkpt lat="49.045130" lon="2.002900"><ele>113.0</ele></trkpt>
+      <trkpt lat="49.045190" lon="2.003080"><ele>113.0</ele></trkpt>
+      <trkpt lat="49.045480" lon="2.003110"><ele>113.0</ele></trkpt>
+      <trkpt lat="49.047540" lon="2.007800"><ele>114.0</ele></trkpt>
+      <trkpt lat="49.047480" lon="2.008120"><ele>113.0</ele></trkpt>
+      <trkpt lat="49.047590" lon="2.008330"><ele>114.0</ele></trkpt>
+      <trkpt lat="49.047400" lon="2.009280"><ele>115.0</ele></trkpt>
+      <trkpt lat="49.047490" lon="2.009440"><ele>116.0</ele></trkpt>
+      <trkpt lat="49.047340" lon="2.009760"><ele>116.0</ele></trkpt>
+      <trkpt lat="49.048040" lon="2.010780"><ele>115.0</ele></trkpt>
+      <trkpt lat="49.047890" lon="2.011010"><ele>115.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

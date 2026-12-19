@@ -7,7 +7,30 @@
   </metadata>
   <trk>
     <name>Sentier Robert Louis Stevenson, Bourron → Barbizon</name>
+    <desc>Sentier Robert Louis Stevenson, Bourron → Barbizon. Trace + accès en train depuis la gare de Bourron-Marlotte-Grez : 36,3 km · 260 m D+ · 7 m D+/km. Trace seule : 23,8 km · 197 m D+ · 8 m D+/km.</desc>
     <trkseg>
+      <trkpt lat="48.332700" lon="2.692330"><ele>71.0</ele></trkpt>
+      <trkpt lat="48.332780" lon="2.692270"><ele>71.0</ele></trkpt>
+      <trkpt lat="48.332880" lon="2.692560"><ele>71.0</ele></trkpt>
+      <trkpt lat="48.333070" lon="2.692380"><ele>71.0</ele></trkpt>
+      <trkpt lat="48.333920" lon="2.694480"><ele>70.0</ele></trkpt>
+      <trkpt lat="48.337140" lon="2.697020"><ele>70.0</ele></trkpt>
+      <trkpt lat="48.331830" lon="2.698810"><ele>68.0</ele></trkpt>
+      <trkpt lat="48.328860" lon="2.699010"><ele>74.0</ele></trkpt>
+      <trkpt lat="48.328270" lon="2.695420"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.328270" lon="2.693860"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.325900" lon="2.693660"><ele>78.0</ele></trkpt>
+      <trkpt lat="48.325560" lon="2.693740"><ele>78.0</ele></trkpt>
+      <trkpt lat="48.322630" lon="2.691000"><ele>76.0</ele></trkpt>
+      <trkpt lat="48.322510" lon="2.690470"><ele>76.0</ele></trkpt>
+      <trkpt lat="48.321010" lon="2.689290"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.318580" lon="2.686620"><ele>74.0</ele></trkpt>
+      <trkpt lat="48.318230" lon="2.687570"><ele>74.0</ele></trkpt>
+      <trkpt lat="48.317440" lon="2.688960"><ele>72.0</ele></trkpt>
+      <trkpt lat="48.317390" lon="2.689400"><ele>71.0</ele></trkpt>
+      <trkpt lat="48.317670" lon="2.689930"><ele>71.0</ele></trkpt>
+      <trkpt lat="48.317650" lon="2.690110"><ele>71.0</ele></trkpt>
+      <trkpt lat="48.315680" lon="2.694600"><ele>57.0</ele></trkpt>
       <trkpt lat="48.315680" lon="2.694600"><ele>56.5</ele></trkpt>
       <trkpt lat="48.316290" lon="2.693210"><ele>55.0</ele></trkpt>
       <trkpt lat="48.316570" lon="2.692660"><ele>57.4</ele></trkpt>
@@ -304,6 +327,53 @@
       <trkpt lat="48.444060" lon="2.609060"><ele>81.3</ele></trkpt>
       <trkpt lat="48.444360" lon="2.608130"><ele>81.3</ele></trkpt>
       <trkpt lat="48.444850" lon="2.607160"><ele>80.4</ele></trkpt>
+      <trkpt lat="48.444850" lon="2.607160"><ele>80.0</ele></trkpt>
+      <trkpt lat="48.444360" lon="2.608130"><ele>81.0</ele></trkpt>
+      <trkpt lat="48.442920" lon="2.612170"><ele>81.0</ele></trkpt>
+      <trkpt lat="48.443240" lon="2.620370"><ele>82.0</ele></trkpt>
+      <trkpt lat="48.440990" lon="2.624300"><ele>82.0</ele></trkpt>
+      <trkpt lat="48.442510" lon="2.629090"><ele>84.0</ele></trkpt>
+      <trkpt lat="48.443370" lon="2.630610"><ele>84.0</ele></trkpt>
+      <trkpt lat="48.443800" lon="2.631800"><ele>85.0</ele></trkpt>
+      <trkpt lat="48.444440" lon="2.634440"><ele>85.0</ele></trkpt>
+      <trkpt lat="48.445320" lon="2.636750"><ele>86.0</ele></trkpt>
+      <trkpt lat="48.445140" lon="2.637360"><ele>86.0</ele></trkpt>
+      <trkpt lat="48.445290" lon="2.637470"><ele>86.0</ele></trkpt>
+      <trkpt lat="48.445390" lon="2.637270"><ele>86.0</ele></trkpt>
+      <trkpt lat="48.445850" lon="2.637380"><ele>86.0</ele></trkpt>
+      <trkpt lat="48.446130" lon="2.637780"><ele>86.0</ele></trkpt>
+      <trkpt lat="48.447440" lon="2.637770"><ele>89.0</ele></trkpt>
+      <trkpt lat="48.447340" lon="2.638630"><ele>89.0</ele></trkpt>
+      <trkpt lat="48.447760" lon="2.639090"><ele>91.0</ele></trkpt>
+      <trkpt lat="48.448060" lon="2.640250"><ele>101.0</ele></trkpt>
+      <trkpt lat="48.448690" lon="2.640730"><ele>113.0</ele></trkpt>
+      <trkpt lat="48.448780" lon="2.640990"><ele>118.0</ele></trkpt>
+      <trkpt lat="48.448770" lon="2.642110"><ele>130.0</ele></trkpt>
+      <trkpt lat="48.449120" lon="2.643170"><ele>132.0</ele></trkpt>
+      <trkpt lat="48.449620" lon="2.644070"><ele>132.0</ele></trkpt>
+      <trkpt lat="48.449560" lon="2.647070"><ele>135.0</ele></trkpt>
+      <trkpt lat="48.452490" lon="2.661870"><ele>136.0</ele></trkpt>
+      <trkpt lat="48.452820" lon="2.662200"><ele>135.0</ele></trkpt>
+      <trkpt lat="48.453610" lon="2.662380"><ele>132.0</ele></trkpt>
+      <trkpt lat="48.453930" lon="2.662700"><ele>130.0</ele></trkpt>
+      <trkpt lat="48.454190" lon="2.663840"><ele>124.0</ele></trkpt>
+      <trkpt lat="48.454810" lon="2.665260"><ele>117.0</ele></trkpt>
+      <trkpt lat="48.455090" lon="2.666330"><ele>111.0</ele></trkpt>
+      <trkpt lat="48.455810" lon="2.666910"><ele>106.0</ele></trkpt>
+      <trkpt lat="48.456290" lon="2.667850"><ele>103.0</ele></trkpt>
+      <trkpt lat="48.456780" lon="2.669350"><ele>98.0</ele></trkpt>
+      <trkpt lat="48.457240" lon="2.670120"><ele>97.0</ele></trkpt>
+      <trkpt lat="48.464150" lon="2.675120"><ele>83.0</ele></trkpt>
+      <trkpt lat="48.467780" lon="2.676300"><ele>81.0</ele></trkpt>
+      <trkpt lat="48.468980" lon="2.679970"><ele>83.0</ele></trkpt>
+      <trkpt lat="48.469160" lon="2.680100"><ele>83.0</ele></trkpt>
+      <trkpt lat="48.469360" lon="2.680550"><ele>85.0</ele></trkpt>
+      <trkpt lat="48.473130" lon="2.692620"><ele>82.0</ele></trkpt>
+      <trkpt lat="48.474450" lon="2.692970"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.474880" lon="2.693370"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.475060" lon="2.693340"><ele>73.0</ele></trkpt>
+      <trkpt lat="48.475690" lon="2.692250"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.475530" lon="2.692020"><ele>75.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

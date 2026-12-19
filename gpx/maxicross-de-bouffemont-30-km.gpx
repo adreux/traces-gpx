@@ -2,17 +2,26 @@
 <gpx version="1.1" creator="adreux/traces-gpx" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
     <name>Maxicross de Bouffémont, 30 km</name>
-    <desc>Maxicross de Bouffémont, 30 km. Tracé de course : Maxicross de Bouffémont, par l&#x27;organisation du Maxicross (https://maxicross-bouffemont.adeorun.com). Parcours 2025 ; édition 2027 les 30 et 31 janvier. GPX partagé sur Trace de Trail (horaires retirés). D+ affiché par Trace de Trail. Pas encore testé par Amaury Dreux.</desc>
+    <desc>Maxicross de Bouffémont, 30 km. Tracé de course : Maxicross de Bouffémont, par l'organisation du Maxicross (https://maxicross-bouffemont.adeorun.com). Parcours 2025 ; édition 2027 les 30 et 31 janvier. GPX partagé sur Trace de Trail (horaires retirés). D+ affiché par Trace de Trail. Pas encore testé par Amaury Dreux.</desc>
     <link href="https://maxicross-bouffemont.adeorun.com"><text>Maxicross de Bouffémont, 30 km</text></link>
   </metadata>
   <trk>
     <name>Maxicross de Bouffémont, 30 km</name>
+    <desc>Maxicross de Bouffémont, 30 km. Trace + accès en train depuis la gare de Bouffémont-Moisselles : 33,8 km · 1290 m D+ · 38 m D+/km. Trace seule : 31,3 km · 1285 m D+ · 41 m D+/km.</desc>
     <trkseg>
-      <trkpt lat="49.042480" lon="2.311510"><ele>106.0</ele></trkpt>
-      <trkpt lat="49.042700" lon="2.311650"><ele>106.0</ele></trkpt>
-      <trkpt lat="49.042970" lon="2.311810"><ele>106.0</ele></trkpt>
-      <trkpt lat="49.042940" lon="2.312110"><ele>106.0</ele></trkpt>
-      <trkpt lat="49.042850" lon="2.312530"><ele>106.0</ele></trkpt>
+      <trkpt lat="49.045160" lon="2.322830"><ele>104.0</ele></trkpt>
+      <trkpt lat="49.045240" lon="2.322800"><ele>104.0</ele></trkpt>
+      <trkpt lat="49.045070" lon="2.321450"><ele>105.0</ele></trkpt>
+      <trkpt lat="49.044600" lon="2.321410"><ele>104.0</ele></trkpt>
+      <trkpt lat="49.044180" lon="2.321050"><ele>103.0</ele></trkpt>
+      <trkpt lat="49.043320" lon="2.319870"><ele>105.0</ele></trkpt>
+      <trkpt lat="49.043060" lon="2.319900"><ele>104.0</ele></trkpt>
+      <trkpt lat="49.042130" lon="2.317910"><ele>108.0</ele></trkpt>
+      <trkpt lat="49.041580" lon="2.316220"><ele>109.0</ele></trkpt>
+      <trkpt lat="49.041240" lon="2.314510"><ele>110.0</ele></trkpt>
+      <trkpt lat="49.041060" lon="2.311620"><ele>109.0</ele></trkpt>
+      <trkpt lat="49.041780" lon="2.312300"><ele>107.0</ele></trkpt>
+      <trkpt lat="49.042720" lon="2.312800"><ele>106.0</ele></trkpt>
       <trkpt lat="49.042720" lon="2.312820"><ele>106.0</ele></trkpt>
       <trkpt lat="49.042430" lon="2.312660"><ele>106.0</ele></trkpt>
       <trkpt lat="49.042140" lon="2.312510"><ele>106.0</ele></trkpt>
@@ -1561,6 +1570,24 @@
       <trkpt lat="49.042730" lon="2.311700"><ele>106.0</ele></trkpt>
       <trkpt lat="49.042420" lon="2.311540"><ele>106.0</ele></trkpt>
       <trkpt lat="49.042480" lon="2.311510"><ele>106.0</ele></trkpt>
+      <trkpt lat="49.042700" lon="2.311650"><ele>106.0</ele></trkpt>
+      <trkpt lat="49.042970" lon="2.311810"><ele>106.0</ele></trkpt>
+      <trkpt lat="49.042940" lon="2.312110"><ele>106.0</ele></trkpt>
+      <trkpt lat="49.042850" lon="2.312530"><ele>106.0</ele></trkpt>
+      <trkpt lat="49.042720" lon="2.312820"><ele>106.0</ele></trkpt>
+      <trkpt lat="49.042720" lon="2.312800"><ele>106.0</ele></trkpt>
+      <trkpt lat="49.041780" lon="2.312300"><ele>107.0</ele></trkpt>
+      <trkpt lat="49.041060" lon="2.311620"><ele>109.0</ele></trkpt>
+      <trkpt lat="49.041240" lon="2.314510"><ele>110.0</ele></trkpt>
+      <trkpt lat="49.041580" lon="2.316220"><ele>109.0</ele></trkpt>
+      <trkpt lat="49.042130" lon="2.317910"><ele>108.0</ele></trkpt>
+      <trkpt lat="49.043060" lon="2.319900"><ele>104.0</ele></trkpt>
+      <trkpt lat="49.043320" lon="2.319870"><ele>105.0</ele></trkpt>
+      <trkpt lat="49.044180" lon="2.321050"><ele>103.0</ele></trkpt>
+      <trkpt lat="49.044600" lon="2.321410"><ele>104.0</ele></trkpt>
+      <trkpt lat="49.045070" lon="2.321450"><ele>105.0</ele></trkpt>
+      <trkpt lat="49.045240" lon="2.322800"><ele>104.0</ele></trkpt>
+      <trkpt lat="49.045160" lon="2.322830"><ele>104.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

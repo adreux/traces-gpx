@@ -4,7 +4,8 @@
 <wpt lat="44.122393" lon="5.178038"><name>Départ Bédoin</name></wpt>
 <wpt lat="44.124029" lon="5.178582"><name>Colline Saint-Antonin (vue)</name></wpt>
 <wpt lat="44.120500" lon="5.224760"><name>Demi-tour Sainte-Colombe (vue)</name></wpt>
-<trk><name>Ven 27 - footing facile Bédoin > Sainte-Colombe A/R</name><trkseg>
+<trk><name>Ven 27 - footing facile Bédoin > Sainte-Colombe A/R</name>
+    <desc>Footing de Bédoin à Sainte-Colombe : 9,3 km · 199 m D+ · 21 m D+/km.</desc><trkseg>
 <trkpt lat="44.122393" lon="5.178038"><ele>307</ele></trkpt>
 <trkpt lat="44.124029" lon="5.178582"><ele>322</ele></trkpt>
 <trkpt lat="44.123360" lon="5.180520"><ele>307</ele></trkpt>

@@ -1,0 +1,276 @@
+{
+ "_note": "Photos des parcours et des zones. Les photos d'Amaury sont dans assets/photos ; les autres viennent de Wikimedia Commons, sous licence libre, avec auteur et licence. {w} = largeur de la vignette.",
+ "parcours": {
+  "la-frette-montigny-sannois-chataignes": [
+   {
+    "src": "assets/photos/buttes-parisis-allee-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Allée en sous-bois sur les Buttes du Parisis",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/buttes-parisis-chemin-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Sur le chemin, le jour du test",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/buttes-parisis-vue-paris-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Vue vers Paris depuis les Buttes",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/buttes-parisis-chateau-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Le château de la Tour, en haut de la butte",
+    "auteur": "Amaury Dreux"
+   }
+  ],
+  "bedoin-sainte-colombe": [
+   {
+    "src": "assets/photos/bedoin-vignes-ventoux-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Les vignes de Bédoin, le Ventoux enneigé au fond",
+    "auteur": "Amaury Dreux"
+   }
+  ],
+  "chalet-reynard-sommet-bedoin": [
+   {
+    "src": "assets/photos/ventoux-route-enneigee-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "La route du sommet sous la neige",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/ventoux-sommet-amaury-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Au sommet, 1 910 m",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/ventoux-observatoire-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "L'observatoire du sommet",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/ventoux-crete-neige-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Sur la crête enneigée",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/ventoux-balisage-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Le balisage dans la descente vers Bédoin",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/ventoux-foret-cedres-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Dans la forêt, plus bas",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/ventoux-coucher-pins-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Coucher de soleil dans les pins",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/ventoux-coucher-soleil-{w}.webp",
+    "tailles": [
+     480,
+     1200
+    ],
+    "legende": "Le soleil se couche sur la plaine",
+    "auteur": "Amaury Dreux"
+   }
+  ],
+  "chalet-reynard-bedoin-descente": [
+   {
+    "src": "assets/photos/bedoin-village-ventoux-{w}.webp",
+    "tailles": [
+     480,
+     900
+    ],
+    "legende": "Arrivée à Bédoin, le Ventoux derrière",
+    "auteur": "Amaury Dreux"
+   },
+   {
+    "src": "assets/photos/bedoin-eglise-{w}.webp",
+    "tailles": [
+     480,
+     900
+    ],
+    "legende": "L'église de Bédoin",
+    "auteur": "Amaury Dreux"
+   }
+  ]
+ },
+ "zones": {
+  "Coteaux du 92 : Issy, Meudon, Clamart, Verrières": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/For%C3%AAt_domaniale_de_Meudon_%40_Meudon_%2828248271901%29.jpg/{w}px-For%C3%AAt_domaniale_de_Meudon_%40_Meudon_%2828248271901%29.jpg",
+   "legende": "Forêt domaniale de Meudon",
+   "auteur": "Guilhem Vellut",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:For%C3%AAt_domaniale_de_Meudon_@_Meudon_(28248271901).jpg",
+   "commons": true
+  },
+  "Forêt de Montmorency": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Saint-Prix_%2895%29%2C_lieu-dit_les_Sapins_Br%C3%BBl%C3%A9s%2C_for%C3%AAt_de_Montmorency_%282%29.jpg/{w}px-Saint-Prix_%2895%29%2C_lieu-dit_les_Sapins_Br%C3%BBl%C3%A9s%2C_for%C3%AAt_de_Montmorency_%282%29.jpg",
+   "legende": "Clairière des Sapins Brûlés, forêt de Montmorency",
+   "auteur": "P.poschadel",
+   "licence": "CC BY-SA 2.0 FR",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint-Prix_(95),_lieu-dit_les_Sapins_Br%C3%BBl%C3%A9s,_for%C3%AAt_de_Montmorency_(2).jpg",
+   "commons": true
+  },
+  "Forêt de Marly": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Route_Royale_For%C3%AAt_Marly_-_Noisy-le-Roi_%28FR78%29_-_2024-06-08_-_2.jpg/{w}px-Route_Royale_For%C3%AAt_Marly_-_Noisy-le-Roi_%28FR78%29_-_2024-06-08_-_2.jpg",
+   "legende": "Route royale, forêt de Marly",
+   "auteur": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Route_Royale_For%C3%AAt_Marly_-_Noisy-le-Roi_(FR78)_-_2024-06-08_-_2.jpg",
+   "commons": true
+  },
+  "Vallée de l'Yvette : Bures et Gif (RER B)": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Parc_naturel_r%C3%A9gional_de_la_Haute_Vall%C3%A9e_de_Chevreuse%2C_Foret_de_Rambouillet_-_Soleil_d%27automne.jpg/{w}px-Parc_naturel_r%C3%A9gional_de_la_Haute_Vall%C3%A9e_de_Chevreuse%2C_Foret_de_Rambouillet_-_Soleil_d%27automne.jpg",
+   "legende": "Soleil d'automne, Parc naturel régional de la Haute Vallée de Chevreuse",
+   "auteur": "C Hardy",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Parc_naturel_r%C3%A9gional_de_la_Haute_Vall%C3%A9e_de_Chevreuse,_Foret_de_Rambouillet_-_Soleil_d%27automne.jpg",
+   "commons": true
+  },
+  "Haute vallée de Chevreuse": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Parc_naturel_r%C3%A9gional_de_la_Haute_Vall%C3%A9e_de_Chevreuse%2C_Foret_de_Rambouillet_-_Soleil_d%27automne.jpg/{w}px-Parc_naturel_r%C3%A9gional_de_la_Haute_Vall%C3%A9e_de_Chevreuse%2C_Foret_de_Rambouillet_-_Soleil_d%27automne.jpg",
+   "legende": "Soleil d'automne, Parc naturel régional de la Haute Vallée de Chevreuse",
+   "auteur": "C Hardy",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Parc_naturel_r%C3%A9gional_de_la_Haute_Vall%C3%A9e_de_Chevreuse,_Foret_de_Rambouillet_-_Soleil_d%27automne.jpg",
+   "commons": true
+  },
+  "Fontainebleau côté gares (Transilien R)": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Gorges_de_Franchard_23.JPG/{w}px-Gorges_de_Franchard_23.JPG",
+   "legende": "Gorges de Franchard, forêt de Fontainebleau",
+   "auteur": "Thesupermat",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gorges_de_Franchard_23.JPG",
+   "commons": true
+  },
+  "Forêt de L'Isle-Adam": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/L%27Isle-Adam_%2895%29%2C_route_de_Stors.jpg/{w}px-L%27Isle-Adam_%2895%29%2C_route_de_Stors.jpg",
+   "legende": "Route de Stors, forêt de L'Isle-Adam",
+   "auteur": "P.poschadel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:L%27Isle-Adam_(95),_route_de_Stors.jpg",
+   "commons": true
+  },
+  "Forêt de Rambouillet": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/For%C3%AAt_de_Rambouillet_%E2%80%94_automne_2018_%2810%29.jpg/{w}px-For%C3%AAt_de_Rambouillet_%E2%80%94_automne_2018_%2810%29.jpg",
+   "legende": "Forêt de Rambouillet en automne",
+   "auteur": "Jules Xénard",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:For%C3%AAt_de_Rambouillet_%E2%80%94_automne_2018_(10).jpg",
+   "commons": true
+  },
+  "Trois Pignons et sud de Fontainebleau": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/For%C3%AAt_domaniale_des_Trois_Pignons-Lac_de_sable_du_Cul_du_Chien-20100304.jpg/{w}px-For%C3%AAt_domaniale_des_Trois_Pignons-Lac_de_sable_du_Cul_du_Chien-20100304.jpg",
+   "legende": "Lac de sable du Cul du Chien, Trois Pignons",
+   "auteur": "Daniel Villafruela",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:For%C3%AAt_domaniale_des_Trois_Pignons-Lac_de_sable_du_Cul_du_Chien-20100304.jpg",
+   "commons": true
+  },
+  "Forêt de Carnelle (Val-d'Oise)": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Le_Lac_Bleu_de_la_For%C3%AAt_de_Carnelle.jpg/{w}px-Le_Lac_Bleu_de_la_For%C3%AAt_de_Carnelle.jpg",
+   "legende": "Le lac Bleu, forêt de Carnelle",
+   "auteur": "AeliaFlora",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Lac_Bleu_de_la_For%C3%AAt_de_Carnelle.jpg",
+   "commons": true
+  },
+  "Vexin : Menucourt et Vaux-sur-Seine": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Paysage_du_Vexin._-_Vue_sur_la_route_de_Montreuil-sur-Epte_%C3%A0_Saint-Clair-sur-Epte._2001%2C_Archives_d%C3%A9partementales_du_Val-d%27Oise%2C_2468_W_16558.jpg/{w}px-Paysage_du_Vexin._-_Vue_sur_la_route_de_Montreuil-sur-Epte_%C3%A0_Saint-Clair-sur-Epte._2001%2C_Archives_d%C3%A9partementales_du_Val-d%27Oise%2C_2468_W_16558.jpg",
+   "legende": "Paysage du Vexin français",
+   "auteur": "Archives départementales du Val-d'Oise",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paysage_du_Vexin._-_Vue_sur_la_route_de_Montreuil-sur-Epte_%C3%A0_Saint-Clair-sur-Epte._2001,_Archives_d%C3%A9partementales_du_Val-d%27Oise,_2468_W_16558.jpg",
+   "commons": true
+  },
+  "Calanques : Marseille": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/En-Vau_calanque_10.jpg/{w}px-En-Vau_calanque_10.jpg",
+   "legende": "Plage de la calanque d'En-Vau",
+   "auteur": "kallerna",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:En-Vau_calanque_10.jpg",
+   "commons": true
+  },
+  "Buttes du Parisis (Val-d'Oise)": {
+   "src": "assets/photos/buttes-parisis-allee-{w}.webp",
+   "tailles": [
+    480,
+    1200
+   ],
+   "legende": "Allée en sous-bois sur les Buttes du Parisis, 11 novembre 2026",
+   "auteur": "Amaury Dreux"
+  },
+  "Mont Ventoux : Bédoin (Vaucluse)": {
+   "src": "assets/photos/bedoin-vignes-ventoux-{w}.webp",
+   "tailles": [
+    480,
+    1200
+   ],
+   "legende": "Les vignes de Bédoin et le Ventoux enneigé, 27 novembre 2026",
+   "auteur": "Amaury Dreux"
+  }
+ }
+}

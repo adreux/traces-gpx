@@ -2,12 +2,17 @@
 <gpx version="1.1" creator="adreux/traces-gpx" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
     <name>GRP Ceinture Verte, étape 19 (Saint-Nom → Vaucresson)</name>
-    <desc>GRP Ceinture Verte, étape 19 (Saint-Nom → Vaucresson). Itinéraire balisé (GR de Pays Ceinture verte d&#x27;Île-de-France (balisage FFRandonnée)). Tracé : © contributeurs OpenStreetMap, licence ODbL. Altitude IGN. Pas encore testé par Amaury Dreux.</desc>
+    <desc>GRP Ceinture Verte, étape 19 (Saint-Nom → Vaucresson). Itinéraire balisé (GR de Pays Ceinture verte d'Île-de-France (balisage FFRandonnée)). Tracé : © contributeurs OpenStreetMap, licence ODbL. Altitude IGN. Pas encore testé par Amaury Dreux.</desc>
     <link href="https://www.openstreetmap.org/relation/17381586"><text>GRP Ceinture Verte, étape 19 (Saint-Nom → Vaucresson)</text></link>
   </metadata>
   <trk>
     <name>GRP Ceinture Verte, étape 19 (Saint-Nom → Vaucresson)</name>
+    <desc>GRP Ceinture Verte, étape 19 (Saint-Nom → Vaucresson). Trace + accès en train depuis la gare de Saint-Nom-la-Bretèche - Forêt-De-Marly : 11,9 km · 310 m D+ · 26 m D+/km. Trace seule : 11,0 km · 300 m D+ · 27 m D+/km.</desc>
     <trkseg>
+      <trkpt lat="48.867780" lon="2.050840"><ele>130.0</ele></trkpt>
+      <trkpt lat="48.866800" lon="2.050940"><ele>135.0</ele></trkpt>
+      <trkpt lat="48.866710" lon="2.050850"><ele>134.0</ele></trkpt>
+      <trkpt lat="48.866720" lon="2.050190"><ele>136.0</ele></trkpt>
       <trkpt lat="48.866720" lon="2.050190"><ele>138.1</ele></trkpt>
       <trkpt lat="48.866700" lon="2.050590"><ele>132.3</ele></trkpt>
       <trkpt lat="48.866720" lon="2.051040"><ele>136.6</ele></trkpt>
@@ -250,6 +255,18 @@
       <trkpt lat="48.838000" lon="2.145520"><ele>161.6</ele></trkpt>
       <trkpt lat="48.837690" lon="2.145680"><ele>164.2</ele></trkpt>
       <trkpt lat="48.837230" lon="2.145930"><ele>165.5</ele></trkpt>
+      <trkpt lat="48.837230" lon="2.145930"><ele>165.0</ele></trkpt>
+      <trkpt lat="48.838160" lon="2.146190"><ele>164.0</ele></trkpt>
+      <trkpt lat="48.838420" lon="2.149990"><ele>150.0</ele></trkpt>
+      <trkpt lat="48.837740" lon="2.150420"><ele>143.0</ele></trkpt>
+      <trkpt lat="48.837650" lon="2.151400"><ele>140.0</ele></trkpt>
+      <trkpt lat="48.837410" lon="2.151340"><ele>142.0</ele></trkpt>
+      <trkpt lat="48.837430" lon="2.152330"><ele>141.0</ele></trkpt>
+      <trkpt lat="48.837210" lon="2.152380"><ele>142.0</ele></trkpt>
+      <trkpt lat="48.837080" lon="2.152240"><ele>142.0</ele></trkpt>
+      <trkpt lat="48.836890" lon="2.152670"><ele>141.0</ele></trkpt>
+      <trkpt lat="48.836720" lon="2.152590"><ele>142.0</ele></trkpt>
+      <trkpt lat="48.836660" lon="2.152720"><ele>143.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

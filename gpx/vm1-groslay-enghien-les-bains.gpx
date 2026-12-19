@@ -7,7 +7,14 @@
   </metadata>
   <trk>
     <name>VM1 Groslay → Enghien-les-Bains</name>
+    <desc>VM1 Groslay → Enghien-les-Bains. Trace + accès en train depuis la gare de Groslay : 11,8 km · 215 m D+ · 18 m D+/km. Trace seule : 11,5 km · 210 m D+ · 18 m D+/km.</desc>
     <trkseg>
+      <trkpt lat="48.984290" lon="2.353350"><ele>60.0</ele></trkpt>
+      <trkpt lat="48.984230" lon="2.353430"><ele>60.0</ele></trkpt>
+      <trkpt lat="48.984340" lon="2.353570"><ele>60.0</ele></trkpt>
+      <trkpt lat="48.983910" lon="2.352870"><ele>57.0</ele></trkpt>
+      <trkpt lat="48.984110" lon="2.352030"><ele>59.0</ele></trkpt>
+      <trkpt lat="48.984030" lon="2.351790"><ele>60.0</ele></trkpt>
       <trkpt lat="48.984030" lon="2.351800"><ele>59.7</ele></trkpt>
       <trkpt lat="48.984010" lon="2.351710"><ele>59.8</ele></trkpt>
       <trkpt lat="48.983460" lon="2.351470"><ele>59.9</ele></trkpt>
@@ -233,6 +240,10 @@
       <trkpt lat="48.974640" lon="2.308700"><ele>51.2</ele></trkpt>
       <trkpt lat="48.973290" lon="2.306860"><ele>46.2</ele></trkpt>
       <trkpt lat="48.973320" lon="2.306750"><ele>46.0</ele></trkpt>
+      <trkpt lat="48.973320" lon="2.306750"><ele>46.0</ele></trkpt>
+      <trkpt lat="48.973180" lon="2.307110"><ele>47.0</ele></trkpt>
+      <trkpt lat="48.973090" lon="2.306970"><ele>47.0</ele></trkpt>
+      <trkpt lat="48.972770" lon="2.307320"><ele>47.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

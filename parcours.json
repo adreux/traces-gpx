@@ -38,12 +38,19 @@
     "id": "sentier-des-3-vallees-pr-7",
     "titre": "Sentier des 3 Vallées (PR 7)",
     "zone": "Coteaux du 92 : Issy, Meudon, Clamart, Verrières",
-    "type": "Aller simple",
+    "type": "Aller simple, de gare à gare",
     "teste": false,
-    "distance_km": 28.7,
+    "distance_km": 28.8,
     "dplus_m": 480,
     "acces": {
-      "texte": "Départ métro 12 Mairie d'Issy, arrivée RER B/C Massy-Verrières"
+      "depart": {
+        "gare": "Mairie d'Issy",
+        "ligne": "Métro 12"
+      },
+      "arrivee": {
+        "gare": "Massy-Verrières",
+        "ligne": "RER B / RER C"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -53,19 +60,39 @@
     },
     "gpx": "gpx/sentier-des-3-vallees-pr-7.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Mairie d'Issy et arriver à la gare de Massy-Verrières : 140 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 28,7 km et 480 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/sentier-des-3-vallees-pr-7.gpx",
+    "liaison": {
+      "m": 136,
+      "depart_m": 37,
+      "arrivee_m": 99,
+      "dplus_m": 0,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 28.7,
+      "dplus_m": 480
+    }
   },
   {
     "id": "l-abbaye-aux-bois",
     "titre": "L'Abbaye aux bois",
     "zone": "Coteaux du 92 : Issy, Meudon, Clamart, Verrières",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 11.8,
-    "dplus_m": 225,
+    "distance_km": 12.1,
+    "dplus_m": 230,
     "acces": {
-      "texte": "Transilien V Igny (100 m du tracé) ou Bièvres (400 m)"
+      "depart": {
+        "gare": "Igny",
+        "ligne": "Transilien V"
+      },
+      "arrivee": {
+        "gare": "Igny",
+        "ligne": "Transilien V"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -75,19 +102,39 @@
     },
     "gpx": "gpx/l-abbaye-aux-bois.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare d’Igny et y revenir : 260 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 11,8 km et 225 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/l-abbaye-aux-bois.gpx",
+    "liaison": {
+      "m": 261,
+      "depart_m": 131,
+      "arrivee_m": 131,
+      "dplus_m": 3,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 11.8,
+      "dplus_m": 225
+    }
   },
   {
     "id": "foret-de-verrieres",
     "titre": "Forêt de Verrières",
     "zone": "Coteaux du 92 : Issy, Meudon, Clamart, Verrières",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 10.6,
-    "dplus_m": 134,
+    "distance_km": 12.4,
+    "dplus_m": 220,
     "acces": {
-      "texte": "Transilien V Igny (600 m du tracé)"
+      "depart": {
+        "gare": "Igny",
+        "ligne": "Transilien V"
+      },
+      "arrivee": {
+        "gare": "Igny",
+        "ligne": "Transilien V"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -97,19 +144,39 @@
     },
     "gpx": "gpx/foret-de-verrieres.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare d’Igny et y revenir : 1,8 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 10,6 km et 134 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/foret-de-verrieres.gpx",
+    "liaison": {
+      "m": 1777,
+      "depart_m": 888,
+      "arrivee_m": 888,
+      "dplus_m": 84,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 10.6,
+      "dplus_m": 134
+    }
   },
   {
     "id": "grp-ceinture-verte-etape-12-groslay-taverny",
     "titre": "GRP Ceinture Verte, étape 12 (Groslay → Taverny)",
     "zone": "Forêt de Montmorency",
-    "type": "Aller simple",
+    "type": "Aller simple, de gare à gare",
     "teste": false,
-    "distance_km": 14.5,
-    "dplus_m": 349,
+    "distance_km": 17.1,
+    "dplus_m": 350,
     "acces": {
-      "texte": "Transilien H Groslay (départ à 100 m), arrivée à ≈ 2,5 km de la gare de Taverny"
+      "depart": {
+        "gare": "Groslay",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Vaucelles",
+        "ligne": "Transilien H"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -119,20 +186,40 @@
     },
     "gpx": "gpx/grp-ceinture-verte-etape-12-groslay-taverny.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Groslay et arriver à la gare de Vaucelles : 2,6 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 14,5 km et 349 m D+ ; il reste téléchargeable sans les liaisons.",
       "Aller simple, D− 226 m.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/grp-ceinture-verte-etape-12-groslay-taverny.gpx",
+    "liaison": {
+      "m": 2578,
+      "depart_m": 149,
+      "arrivee_m": 2428,
+      "dplus_m": 0,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 14.5,
+      "dplus_m": 349
+    }
   },
   {
     "id": "vm1-groslay-enghien-les-bains",
     "titre": "VM1 Groslay → Enghien-les-Bains",
     "zone": "Forêt de Montmorency",
-    "type": "Aller simple",
+    "type": "Aller simple, de gare à gare",
     "teste": false,
-    "distance_km": 11.5,
-    "dplus_m": 210,
+    "distance_km": 11.8,
+    "dplus_m": 215,
     "acces": {
-      "texte": "Transilien H Groslay → Enghien-les-Bains (200 m)"
+      "depart": {
+        "gare": "Groslay",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Enghien-Les-Bains",
+        "ligne": "Transilien H"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -142,20 +229,40 @@
     },
     "gpx": "gpx/vm1-groslay-enghien-les-bains.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Groslay et arriver à la gare d’Enghien-Les-Bains : 270 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 11,5 km et 210 m D+ ; il reste téléchargeable sans les liaisons.",
       "Aller simple.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/vm1-groslay-enghien-les-bains.gpx",
+    "liaison": {
+      "m": 268,
+      "depart_m": 180,
+      "arrivee_m": 89,
+      "dplus_m": 3,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 11.5,
+      "dplus_m": 210
+    }
   },
   {
     "id": "sentier-de-l-aqueduc-buc",
     "titre": "Sentier de l'aqueduc (Buc)",
     "zone": "Bois de Versailles : Jouy-en-Josas et Buc",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 13.9,
-    "dplus_m": 251,
+    "distance_km": 14.0,
+    "dplus_m": 250,
     "acces": {
-      "texte": "Transilien V Jouy-en-Josas (300 m)"
+      "depart": {
+        "gare": "Jouy-en-Josas",
+        "ligne": "Transilien V"
+      },
+      "arrivee": {
+        "gare": "Jouy-en-Josas",
+        "ligne": "Transilien V"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -165,19 +272,39 @@
     },
     "gpx": "gpx/sentier-de-l-aqueduc-buc.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Jouy-en-Josas et y revenir : 50 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 13,9 km et 251 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/sentier-de-l-aqueduc-buc.gpx",
+    "liaison": {
+      "m": 51,
+      "depart_m": 26,
+      "arrivee_m": 26,
+      "dplus_m": 0,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 13.9,
+      "dplus_m": 251
+    }
   },
   {
     "id": "sentier-des-cotes-de-montbron",
     "titre": "Sentier des côtes de Montbron",
     "zone": "Bois de Versailles : Jouy-en-Josas et Buc",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 10.9,
-    "dplus_m": 166,
+    "distance_km": 11.0,
+    "dplus_m": 165,
     "acces": {
-      "texte": "Transilien V Petit-Jouy-les-Loges (100 m)"
+      "depart": {
+        "gare": "Petit-Jouy-les-Loges",
+        "ligne": "Transilien V"
+      },
+      "arrivee": {
+        "gare": "Petit-Jouy-les-Loges",
+        "ligne": "Transilien V"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -187,19 +314,39 @@
     },
     "gpx": "gpx/sentier-des-cotes-de-montbron.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Petit-Jouy-les-Loges et y revenir : 120 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 10,9 km et 166 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/sentier-des-cotes-de-montbron.gpx",
+    "liaison": {
+      "m": 123,
+      "depart_m": 61,
+      "arrivee_m": 61,
+      "dplus_m": 0,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 10.9,
+      "dplus_m": 166
+    }
   },
   {
     "id": "grp-ceinture-verte-etape-19-saint-nom-vaucresson",
     "titre": "GRP Ceinture Verte, étape 19 (Saint-Nom → Vaucresson)",
     "zone": "Forêt de Marly",
-    "type": "Aller simple",
+    "type": "Aller simple, de gare à gare",
     "teste": false,
-    "distance_km": 11.0,
-    "dplus_m": 300,
+    "distance_km": 11.9,
+    "dplus_m": 310,
     "acces": {
-      "texte": "Transilien L Saint-Nom-la-Bretèche (100 m), arrivée à 500 m de la gare de Vaucresson"
+      "depart": {
+        "gare": "Saint-Nom-la-Bretèche - Forêt-De-Marly",
+        "ligne": "Transilien L / Tram 13"
+      },
+      "arrivee": {
+        "gare": "Vaucresson",
+        "ligne": "Transilien L"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -209,20 +356,40 @@
     },
     "gpx": "gpx/grp-ceinture-verte-etape-19-saint-nom-vaucresson.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Saint-Nom-la-Bretèche - Forêt-De-Marly et arriver à la gare de Vaucresson : 920 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 11,0 km et 300 m D+ ; il reste téléchargeable sans les liaisons.",
       "Aller simple, D− 274 m.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/grp-ceinture-verte-etape-19-saint-nom-vaucresson.gpx",
+    "liaison": {
+      "m": 920,
+      "depart_m": 169,
+      "arrivee_m": 750,
+      "dplus_m": 11,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 11.0,
+      "dplus_m": 300
+    }
   },
   {
     "id": "station-de-trail-6-meridon-chevreuse",
     "titre": "Station de Trail #6 Méridon Chevreuse",
     "zone": "Vallée de l'Yvette : Bures et Gif (RER B)",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 32.0,
-    "dplus_m": 651,
+    "distance_km": 32.7,
+    "dplus_m": 670,
     "acces": {
-      "texte": "RER B Bures-sur-Yvette (400 m)"
+      "depart": {
+        "gare": "Bures-sur-Yvette",
+        "ligne": "RER B"
+      },
+      "arrivee": {
+        "gare": "Bures-sur-Yvette",
+        "ligne": "RER B"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -232,19 +399,39 @@
     },
     "gpx": "gpx/station-de-trail-6-meridon-chevreuse.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Bures-sur-Yvette et y revenir : 700 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 32,0 km et 651 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/station-de-trail-6-meridon-chevreuse.gpx",
+    "liaison": {
+      "m": 704,
+      "depart_m": 352,
+      "arrivee_m": 352,
+      "dplus_m": 21,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 32.0,
+      "dplus_m": 651
+    }
   },
   {
     "id": "station-de-trail-7-merantaise",
     "titre": "Station de Trail #7 Mérantaise",
     "zone": "Vallée de l'Yvette : Bures et Gif (RER B)",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 26.9,
-    "dplus_m": 553,
+    "distance_km": 27.7,
+    "dplus_m": 560,
     "acces": {
-      "texte": "RER B Bures-sur-Yvette (400 m)"
+      "depart": {
+        "gare": "Gif-sur-Yvette",
+        "ligne": "RER B"
+      },
+      "arrivee": {
+        "gare": "Gif-sur-Yvette",
+        "ligne": "RER B"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -254,19 +441,39 @@
     },
     "gpx": "gpx/station-de-trail-7-merantaise.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Gif-sur-Yvette et y revenir : 760 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 26,9 km et 553 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/station-de-trail-7-merantaise.gpx",
+    "liaison": {
+      "m": 758,
+      "depart_m": 379,
+      "arrivee_m": 379,
+      "dplus_m": 8,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 26.9,
+      "dplus_m": 553
+    }
   },
   {
     "id": "station-de-trail-4-aigrefoin",
     "titre": "Station de Trail #4 Aigrefoin",
     "zone": "Vallée de l'Yvette : Bures et Gif (RER B)",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 16.6,
-    "dplus_m": 331,
+    "distance_km": 17.4,
+    "dplus_m": 340,
     "acces": {
-      "texte": "RER B Bures-sur-Yvette (400 m)"
+      "depart": {
+        "gare": "Gif-sur-Yvette",
+        "ligne": "RER B"
+      },
+      "arrivee": {
+        "gare": "Gif-sur-Yvette",
+        "ligne": "RER B"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -276,19 +483,39 @@
     },
     "gpx": "gpx/station-de-trail-4-aigrefoin.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Gif-sur-Yvette et y revenir : 760 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 16,6 km et 331 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/station-de-trail-4-aigrefoin.gpx",
+    "liaison": {
+      "m": 758,
+      "depart_m": 379,
+      "arrivee_m": 379,
+      "dplus_m": 8,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 16.6,
+      "dplus_m": 331
+    }
   },
   {
     "id": "entre-plateau-et-vallee-a-gif",
     "titre": "Entre Plateau et Vallée à Gif",
     "zone": "Vallée de l'Yvette : Bures et Gif (RER B)",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 10.4,
-    "dplus_m": 122,
+    "distance_km": 10.5,
+    "dplus_m": 120,
     "acces": {
-      "texte": "RER B Gif-sur-Yvette (au départ)"
+      "depart": {
+        "gare": "Gif-sur-Yvette",
+        "ligne": "RER B"
+      },
+      "arrivee": {
+        "gare": "Gif-sur-Yvette",
+        "ligne": "RER B"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -298,19 +525,39 @@
     },
     "gpx": "gpx/entre-plateau-et-vallee-a-gif.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Gif-sur-Yvette et y revenir : 60 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 10,4 km et 122 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/entre-plateau-et-vallee-a-gif.gpx",
+    "liaison": {
+      "m": 55,
+      "depart_m": 28,
+      "arrivee_m": 28,
+      "dplus_m": 0,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 10.4,
+      "dplus_m": 122
+    }
   },
   {
     "id": "sentier-denecourt-colinet-12-est",
     "titre": "Sentier Denecourt-Colinet 12 Est",
     "zone": "Fontainebleau côté gares (Transilien R)",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 8.1,
-    "dplus_m": 162,
+    "distance_km": 13.0,
+    "dplus_m": 175,
     "acces": {
-      "texte": "Transilien R Bois-le-Roi (≈ 2 km)"
+      "depart": {
+        "gare": "Bois-le-Roi",
+        "ligne": "Transilien R"
+      },
+      "arrivee": {
+        "gare": "Bois-le-Roi",
+        "ligne": "Transilien R"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -320,21 +567,41 @@
     },
     "gpx": "gpx/sentier-denecourt-colinet-12-est.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Bois-le-Roi et y revenir : 4,9 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 8,1 km et 162 m D+ ; il reste téléchargeable sans les liaisons.",
       "Fontainebleau : après les incendies de juillet 2026, vérifie la carte interactive de l'ONF avant de partir.",
       "Chasse : certaines parcelles sont fermées les jours de chasse en automne et en hiver (calendriers ONF).",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/sentier-denecourt-colinet-12-est.gpx",
+    "liaison": {
+      "m": 4859,
+      "depart_m": 2429,
+      "arrivee_m": 2429,
+      "dplus_m": 15,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 8.1,
+      "dplus_m": 162
+    }
   },
   {
     "id": "circuit-de-decouverte-des-points-de-vue",
     "titre": "Circuit de découverte des points de vue",
     "zone": "Fontainebleau côté gares (Transilien R)",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 10.0,
-    "dplus_m": 128,
+    "distance_km": 10.3,
+    "dplus_m": 135,
     "acces": {
-      "texte": "Transilien R Fontainebleau-Avon (200 m)"
+      "depart": {
+        "gare": "Fontainebleau Avon",
+        "ligne": "Transilien R"
+      },
+      "arrivee": {
+        "gare": "Fontainebleau Avon",
+        "ligne": "Transilien R"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -344,21 +611,41 @@
     },
     "gpx": "gpx/circuit-de-decouverte-des-points-de-vue.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Fontainebleau Avon et y revenir : 340 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 10,0 km et 128 m D+ ; il reste téléchargeable sans les liaisons.",
       "Fontainebleau : après les incendies de juillet 2026, vérifie la carte interactive de l'ONF avant de partir.",
       "Chasse : certaines parcelles sont fermées les jours de chasse en automne et en hiver (calendriers ONF).",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/circuit-de-decouverte-des-points-de-vue.gpx",
+    "liaison": {
+      "m": 345,
+      "depart_m": 172,
+      "arrivee_m": 172,
+      "dplus_m": 7,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 10.0,
+      "dplus_m": 128
+    }
   },
   {
     "id": "sentier-robert-louis-stevenson-bourron-barbizon",
     "titre": "Sentier Robert Louis Stevenson, Bourron → Barbizon",
     "zone": "Fontainebleau côté gares (Transilien R)",
-    "type": "Aller simple",
+    "type": "Aller simple, de gare à gare",
     "teste": false,
-    "distance_km": 23.8,
-    "dplus_m": 197,
+    "distance_km": 36.3,
+    "dplus_m": 260,
     "acces": {
-      "texte": "Transilien R Bourron-Marlotte-Grez (≈ 2 km), pas de gare à Barbizon"
+      "depart": {
+        "gare": "Bourron-Marlotte-Grez",
+        "ligne": "Transilien R"
+      },
+      "arrivee": {
+        "gare": "Bois-le-Roi",
+        "ligne": "Transilien R"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -368,22 +655,42 @@
     },
     "gpx": "gpx/sentier-robert-louis-stevenson-bourron-barbizon.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Bourron-Marlotte-Grez et arriver à la gare de Bois-le-Roi : 12,5 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 23,8 km et 197 m D+ ; il reste téléchargeable sans les liaisons.",
       "Aller simple, traverse des secteurs à vérifier.",
       "Fontainebleau : après les incendies de juillet 2026, vérifie la carte interactive de l'ONF avant de partir.",
       "Chasse : certaines parcelles sont fermées les jours de chasse en automne et en hiver (calendriers ONF).",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/sentier-robert-louis-stevenson-bourron-barbizon.gpx",
+    "liaison": {
+      "m": 12469,
+      "depart_m": 3929,
+      "arrivee_m": 8539,
+      "dplus_m": 62,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 23.8,
+      "dplus_m": 197
+    }
   },
   {
     "id": "la-foret-de-l-isle-adam-ia1",
     "titre": "La forêt de L'Isle-Adam (IA1)",
     "zone": "Forêt de L'Isle-Adam",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 19.1,
-    "dplus_m": 228,
+    "distance_km": 22.8,
+    "dplus_m": 310,
     "acces": {
-      "texte": "Transilien H Valmondois (1 km du tracé)"
+      "depart": {
+        "gare": "Mériel",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Mériel",
+        "ligne": "Transilien H"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -393,20 +700,39 @@
     },
     "gpx": "gpx/la-foret-de-l-isle-adam-ia1.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Mériel et y revenir : 3,7 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 19,1 km et 228 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/la-foret-de-l-isle-adam-ia1.gpx",
+    "liaison": {
+      "m": 3734,
+      "depart_m": 1867,
+      "arrivee_m": 1867,
+      "dplus_m": 81,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 19.1,
+      "dplus_m": 228
+    }
   },
   {
     "id": "paysages-pittoresques-des-vaux-de-cernay",
     "titre": "Paysages pittoresques des Vaux de Cernay",
     "zone": "Haute vallée de Chevreuse",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 8.3,
-    "dplus_m": 159,
+    "distance_km": 17.3,
+    "dplus_m": 175,
     "acces": {
-      "voiture": true,
-      "texte": "Voiture ; Transilien N Les Essarts-le-Roi à ≈ 4 km"
+      "depart": {
+        "gare": "Les-Essarts-le-Roi",
+        "ligne": "Transilien N"
+      },
+      "arrivee": {
+        "gare": "Les-Essarts-le-Roi",
+        "ligne": "Transilien N"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -416,20 +742,39 @@
     },
     "gpx": "gpx/paysages-pittoresques-des-vaux-de-cernay.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Les-Essarts-le-Roi et y revenir : 9,0 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 8,3 km et 159 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/paysages-pittoresques-des-vaux-de-cernay.gpx",
+    "liaison": {
+      "m": 9008,
+      "depart_m": 4504,
+      "arrivee_m": 4504,
+      "dplus_m": 15,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 8.3,
+      "dplus_m": 159
+    }
   },
   {
     "id": "foret-et-villages-hors-du-temps",
     "titre": "Forêt et Villages hors du temps",
     "zone": "Haute vallée de Chevreuse",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 13.4,
-    "dplus_m": 162,
+    "distance_km": 28.4,
+    "dplus_m": 190,
     "acces": {
-      "voiture": true,
-      "texte": ""
+      "depart": {
+        "gare": "Rambouillet",
+        "ligne": "Transilien N"
+      },
+      "arrivee": {
+        "gare": "Rambouillet",
+        "ligne": "Transilien N"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -439,20 +784,39 @@
     },
     "gpx": "gpx/foret-et-villages-hors-du-temps.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Rambouillet et y revenir : 15,0 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 13,4 km et 162 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/foret-et-villages-hors-du-temps.gpx",
+    "liaison": {
+      "m": 14979,
+      "depart_m": 7490,
+      "arrivee_m": 7490,
+      "dplus_m": 28,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 13.4,
+      "dplus_m": 162
+    }
   },
   {
     "id": "jean-racine-cote-abbaye-de-port-royal",
     "titre": "Jean Racine côté Abbaye de Port-Royal",
     "zone": "Haute vallée de Chevreuse",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 10.5,
-    "dplus_m": 127,
+    "distance_km": 18.3,
+    "dplus_m": 140,
     "acces": {
-      "voiture": true,
-      "texte": "Voiture ; RER B Saint-Rémy-lès-Chevreuse à ≈ 4,5 km"
+      "depart": {
+        "gare": "Trappes",
+        "ligne": "Transilien N / Transilien U"
+      },
+      "arrivee": {
+        "gare": "Trappes",
+        "ligne": "Transilien N / Transilien U"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -462,20 +826,39 @@
     },
     "gpx": "gpx/jean-racine-cote-abbaye-de-port-royal.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Trappes et y revenir : 7,8 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 10,5 km et 127 m D+ ; il reste téléchargeable sans les liaisons.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/jean-racine-cote-abbaye-de-port-royal.gpx",
+    "liaison": {
+      "m": 7833,
+      "depart_m": 3916,
+      "arrivee_m": 3916,
+      "dplus_m": 13,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 10.5,
+      "dplus_m": 127
+    }
   },
   {
     "id": "circuit-de-sonchamp",
     "titre": "Circuit de Sonchamp",
     "zone": "Forêt de Rambouillet",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 16.3,
-    "dplus_m": 114,
+    "distance_km": 29.9,
+    "dplus_m": 140,
     "acces": {
-      "voiture": true,
-      "texte": ""
+      "depart": {
+        "gare": "Rambouillet",
+        "ligne": "Transilien N"
+      },
+      "arrivee": {
+        "gare": "Rambouillet",
+        "ligne": "Transilien N"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -485,21 +868,40 @@
     },
     "gpx": "gpx/circuit-de-sonchamp.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Rambouillet et y revenir : 13,6 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 16,3 km et 114 m D+ ; il reste téléchargeable sans les liaisons.",
       "Chasse : certaines parcelles sont fermées les jours de chasse en automne et en hiver (calendriers ONF).",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/circuit-de-sonchamp.gpx",
+    "liaison": {
+      "m": 13596,
+      "depart_m": 6798,
+      "arrivee_m": 6798,
+      "dplus_m": 28,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 16.3,
+      "dplus_m": 114
+    }
   },
   {
     "id": "circuit-des-25-bosses",
     "titre": "Circuit des 25 bosses",
     "zone": "Trois Pignons et sud de Fontainebleau",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 15.0,
-    "dplus_m": 811,
+    "distance_km": 37.1,
+    "dplus_m": 1015,
     "acces": {
-      "voiture": true,
-      "texte": ""
+      "depart": {
+        "gare": "Buno-Gironville",
+        "ligne": "RER D"
+      },
+      "arrivee": {
+        "gare": "Buno-Gironville",
+        "ligne": "RER D"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -509,23 +911,42 @@
     },
     "gpx": "gpx/circuit-des-25-bosses.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Buno-Gironville et y revenir : 22,1 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 15,0 km et 811 m D+ ; il reste téléchargeable sans les liaisons.",
       "Fontainebleau : après les incendies de juillet 2026, vérifie la carte interactive de l'ONF avant de partir.",
       "Chasse : certaines parcelles sont fermées les jours de chasse en automne et en hiver (calendriers ONF).",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
     ],
-    "alerte": "Secteur fermé depuis les incendies de juillet 2026"
+    "alerte": "Secteur fermé depuis les incendies de juillet 2026",
+    "gpx_sans_liaison": "gpx/sans-liaison/circuit-des-25-bosses.gpx",
+    "liaison": {
+      "m": 22098,
+      "depart_m": 11049,
+      "arrivee_m": 11049,
+      "dplus_m": 204,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 15.0,
+      "dplus_m": 811
+    }
   },
   {
     "id": "sentier-denecourt-colinet-16",
     "titre": "Sentier Denecourt-Colinet 16",
     "zone": "Trois Pignons et sud de Fontainebleau",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 8.1,
-    "dplus_m": 235,
+    "distance_km": 31.5,
+    "dplus_m": 420,
     "acces": {
-      "voiture": true,
-      "texte": ""
+      "depart": {
+        "gare": "Maisse",
+        "ligne": "RER D"
+      },
+      "arrivee": {
+        "gare": "Maisse",
+        "ligne": "RER D"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -535,23 +956,42 @@
     },
     "gpx": "gpx/sentier-denecourt-colinet-16.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Maisse et y revenir : 23,4 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 8,1 km et 235 m D+ ; il reste téléchargeable sans les liaisons.",
       "Fontainebleau : après les incendies de juillet 2026, vérifie la carte interactive de l'ONF avant de partir.",
       "Chasse : certaines parcelles sont fermées les jours de chasse en automne et en hiver (calendriers ONF).",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
     ],
-    "alerte": "Secteur fermé depuis les incendies de juillet 2026"
+    "alerte": "Secteur fermé depuis les incendies de juillet 2026",
+    "gpx_sans_liaison": "gpx/sans-liaison/sentier-denecourt-colinet-16.gpx",
+    "liaison": {
+      "m": 23363,
+      "depart_m": 11681,
+      "arrivee_m": 11681,
+      "dplus_m": 183,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 8.1,
+      "dplus_m": 235
+    }
   },
   {
     "id": "larchant",
     "titre": "Larchant",
     "zone": "Trois Pignons et sud de Fontainebleau",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 9.4,
-    "dplus_m": 143,
+    "distance_km": 25.1,
+    "dplus_m": 170,
     "acces": {
-      "voiture": true,
-      "texte": "Voiture ; Transilien R Bourron-Marlotte à ≈ 7 km"
+      "depart": {
+        "gare": "Nemours-Saint-Pierre",
+        "ligne": "Transilien R"
+      },
+      "arrivee": {
+        "gare": "Nemours-Saint-Pierre",
+        "ligne": "Transilien R"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -561,23 +1001,42 @@
     },
     "gpx": "gpx/larchant.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Nemours-Saint-Pierre et y revenir : 15,7 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 9,4 km et 143 m D+ ; il reste téléchargeable sans les liaisons.",
       "Commanderie partiellement fermée l'été 2026 : vérifier.",
       "Fontainebleau : après les incendies de juillet 2026, vérifie la carte interactive de l'ONF avant de partir.",
       "Chasse : certaines parcelles sont fermées les jours de chasse en automne et en hiver (calendriers ONF).",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/larchant.gpx",
+    "liaison": {
+      "m": 15738,
+      "depart_m": 7869,
+      "arrivee_m": 7869,
+      "dplus_m": 25,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 9.4,
+      "dplus_m": 143
+    }
   },
   {
     "id": "la-vallee-de-boissy-aux-cailles",
     "titre": "La vallée de Boissy-aux-Cailles",
     "zone": "Trois Pignons et sud de Fontainebleau",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 16.4,
-    "dplus_m": 172,
+    "distance_km": 36.7,
+    "dplus_m": 285,
     "acces": {
-      "voiture": true,
-      "texte": ""
+      "depart": {
+        "gare": "Buno-Gironville",
+        "ligne": "RER D"
+      },
+      "arrivee": {
+        "gare": "Buno-Gironville",
+        "ligne": "RER D"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -587,22 +1046,41 @@
     },
     "gpx": "gpx/la-vallee-de-boissy-aux-cailles.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Buno-Gironville et y revenir : 20,3 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 16,4 km et 172 m D+ ; il reste téléchargeable sans les liaisons.",
       "Fontainebleau : après les incendies de juillet 2026, vérifie la carte interactive de l'ONF avant de partir.",
       "Chasse : certaines parcelles sont fermées les jours de chasse en automne et en hiver (calendriers ONF).",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/la-vallee-de-boissy-aux-cailles.gpx",
+    "liaison": {
+      "m": 20316,
+      "depart_m": 10158,
+      "arrivee_m": 10158,
+      "dplus_m": 112,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 16.4,
+      "dplus_m": 172
+    }
   },
   {
     "id": "la-grande-boucle-d-acheres",
     "titre": "La grande boucle d'Achères",
     "zone": "Trois Pignons et sud de Fontainebleau",
-    "type": "Boucle",
+    "type": "Boucle depuis la gare",
     "teste": false,
-    "distance_km": 13.3,
-    "dplus_m": 108,
+    "distance_km": 36.6,
+    "dplus_m": 185,
     "acces": {
-      "voiture": true,
-      "texte": ""
+      "depart": {
+        "gare": "Bourron-Marlotte-Grez",
+        "ligne": "Transilien R"
+      },
+      "arrivee": {
+        "gare": "Bourron-Marlotte-Grez",
+        "ligne": "Transilien R"
+      }
     },
     "origine": {
       "type": "balisage",
@@ -612,26 +1090,41 @@
     },
     "gpx": "gpx/la-grande-boucle-d-acheres.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Bourron-Marlotte-Grez et y revenir : 23,3 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 13,3 km et 108 m D+ ; il reste téléchargeable sans les liaisons.",
       "Voisine des Trois Pignons : vérifier.",
       "Fontainebleau : après les incendies de juillet 2026, vérifie la carte interactive de l'ONF avant de partir.",
       "Chasse : certaines parcelles sont fermées les jours de chasse en automne et en hiver (calendriers ONF).",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/la-grande-boucle-d-acheres.gpx",
+    "liaison": {
+      "m": 23316,
+      "depart_m": 11658,
+      "arrivee_m": 11658,
+      "dplus_m": 77,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 13.3,
+      "dplus_m": 108
+    }
   },
   {
     "id": "grp-ceinture-verte-etape-19-en-aller-retour-depuis-saint-nom-la-bretec",
     "titre": "GRP Ceinture Verte, étape 19 en aller-retour depuis Saint-Nom-la-Bretèche",
     "zone": "Forêt de Marly",
-    "type": "Aller-retour depuis la gare",
+    "type": "Aller-retour depuis la gare, depuis la gare",
     "teste": false,
-    "distance_km": 22.0,
-    "dplus_m": 575,
+    "distance_km": 22.3,
+    "dplus_m": 580,
     "acces": {
       "depart": {
-        "gare": "Saint-Nom-la-Bretèche",
-        "ligne": "Transilien L",
-        "paris": "depuis Paris Saint-Lazare",
-        "distance": "100 m"
+        "gare": "Saint-Nom-la-Bretèche - Forêt-De-Marly",
+        "ligne": "Transilien L / Tram 13"
+      },
+      "arrivee": {
+        "gare": "Saint-Nom-la-Bretèche - Forêt-De-Marly",
+        "ligne": "Transilien L / Tram 13"
       }
     },
     "origine": {
@@ -642,23 +1135,39 @@
     },
     "gpx": "gpx/grp-ceinture-verte-etape-19-en-aller-retour-depuis-saint-nom-la-bretec.gpx",
     "notes": [
+      "Trace reprise pour partir de la gare de Saint-Nom-la-Bretèche - Forêt-De-Marly et y revenir : 270 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 22,0 km et 575 m D+ ; il reste téléchargeable sans les liaisons.",
       "Version longue de l'étape 19 : on part et on revient à la gare de Saint-Nom-la-Bretèche.",
       "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/grp-ceinture-verte-etape-19-en-aller-retour-depuis-saint-nom-la-bretec.gpx",
+    "liaison": {
+      "m": 273,
+      "depart_m": 137,
+      "arrivee_m": 137,
+      "dplus_m": 7,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 22.0,
+      "dplus_m": 575
+    }
   },
   {
     "id": "trail-de-beaumont-31-km",
     "titre": "Trail de Beaumont, 31 km",
     "zone": "Forêt de Carnelle (Val-d'Oise)",
-    "type": "Tracé de course",
+    "type": "Tracé de course, depuis la gare",
     "teste": false,
-    "distance_km": 31.0,
-    "dplus_m": 769,
+    "distance_km": 33.5,
+    "dplus_m": 775,
     "acces": {
       "depart": {
         "gare": "Nointel-Mours",
-        "ligne": "Transilien H",
-        "distance": "830 m"
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Nointel-Mours",
+        "ligne": "Transilien H"
       }
     },
     "origine": {
@@ -670,23 +1179,38 @@
     },
     "gpx": "gpx/trail-de-beaumont-31-km.gpx",
     "notes": [
-      "Gare la plus proche : Nointel-Mours (Transilien H), à 830 m du départ.",
+      "Trace reprise pour partir de la gare de Nointel-Mours et y revenir : 2,5 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 31,0 km et 769 m D+ ; il reste téléchargeable sans les liaisons.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/trail-de-beaumont-31-km.gpx",
+    "liaison": {
+      "m": 2543,
+      "depart_m": 1271,
+      "arrivee_m": 1271,
+      "dplus_m": 8,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 31.0,
+      "dplus_m": 769
+    }
   },
   {
     "id": "trail-de-beaumont-15-km",
     "titre": "Trail de Beaumont, 15 km",
     "zone": "Forêt de Carnelle (Val-d'Oise)",
-    "type": "Tracé de course",
+    "type": "Tracé de course, depuis la gare",
     "teste": false,
-    "distance_km": 15.9,
-    "dplus_m": 307,
+    "distance_km": 17.7,
+    "dplus_m": 310,
     "acces": {
       "depart": {
         "gare": "Nointel-Mours",
-        "ligne": "Transilien H",
-        "distance": "815 m"
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Nointel-Mours",
+        "ligne": "Transilien H"
       }
     },
     "origine": {
@@ -698,23 +1222,38 @@
     },
     "gpx": "gpx/trail-de-beaumont-15-km.gpx",
     "notes": [
-      "Gare la plus proche : Nointel-Mours (Transilien H), à 815 m du départ.",
+      "Trace reprise pour partir de la gare de Nointel-Mours et y revenir : 1,8 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 15,9 km et 307 m D+ ; il reste téléchargeable sans les liaisons.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/trail-de-beaumont-15-km.gpx",
+    "liaison": {
+      "m": 1810,
+      "depart_m": 905,
+      "arrivee_m": 905,
+      "dplus_m": 5,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 15.9,
+      "dplus_m": 307
+    }
   },
   {
     "id": "trail-bleu-25-km-la-sanglier",
     "titre": "Trail Bleu, 25 km « La Sanglier »",
     "zone": "Forêt de Marly",
-    "type": "Tracé de course",
+    "type": "Tracé de course, depuis la gare",
     "teste": false,
-    "distance_km": 24.5,
-    "dplus_m": 483,
+    "distance_km": 24.9,
+    "dplus_m": 490,
     "acces": {
       "depart": {
-        "gare": "L'Étang-la-Ville",
-        "ligne": "Transilien L",
-        "distance": "530 m"
+        "gare": "Saint-Nom-la-Bretèche - Forêt-De-Marly",
+        "ligne": "Transilien L / Tram 13"
+      },
+      "arrivee": {
+        "gare": "Saint-Nom-la-Bretèche - Forêt-De-Marly",
+        "ligne": "Transilien L / Tram 13"
       }
     },
     "origine": {
@@ -726,23 +1265,38 @@
     },
     "gpx": "gpx/trail-bleu-25-km-la-sanglier.gpx",
     "notes": [
-      "Gare la plus proche : L'Étang-la-Ville (Transilien L), à 530 m du départ.",
+      "Trace reprise pour partir de la gare de Saint-Nom-la-Bretèche - Forêt-De-Marly et y revenir : 330 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 24,5 km et 483 m D+ ; il reste téléchargeable sans les liaisons.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/trail-bleu-25-km-la-sanglier.gpx",
+    "liaison": {
+      "m": 334,
+      "depart_m": 167,
+      "arrivee_m": 167,
+      "dplus_m": 7,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 24.5,
+      "dplus_m": 483
+    }
   },
   {
     "id": "trail-bleu-15-km-la-chevreuil",
     "titre": "Trail Bleu, 15 km « La Chevreuil »",
     "zone": "Forêt de Marly",
-    "type": "Tracé de course",
+    "type": "Tracé de course, depuis la gare",
     "teste": false,
-    "distance_km": 15.1,
-    "dplus_m": 352,
+    "distance_km": 15.3,
+    "dplus_m": 355,
     "acces": {
       "depart": {
-        "gare": "L'Étang-la-Ville",
-        "ligne": "Transilien L",
-        "distance": "530 m"
+        "gare": "Saint-Nom-la-Bretèche - Forêt-De-Marly",
+        "ligne": "Transilien L / Tram 13"
+      },
+      "arrivee": {
+        "gare": "Saint-Nom-la-Bretèche - Forêt-De-Marly",
+        "ligne": "Transilien L / Tram 13"
       }
     },
     "origine": {
@@ -754,23 +1308,38 @@
     },
     "gpx": "gpx/trail-bleu-15-km-la-chevreuil.gpx",
     "notes": [
-      "Gare la plus proche : L'Étang-la-Ville (Transilien L), à 530 m du départ.",
+      "Trace reprise pour partir de la gare de Saint-Nom-la-Bretèche - Forêt-De-Marly et y revenir : 190 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 15,1 km et 352 m D+ ; il reste téléchargeable sans les liaisons.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/trail-bleu-15-km-la-chevreuil.gpx",
+    "liaison": {
+      "m": 193,
+      "depart_m": 96,
+      "arrivee_m": 96,
+      "dplus_m": 3,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 15.1,
+      "dplus_m": 352
+    }
   },
   {
     "id": "rev7-trail-20-km",
     "titre": "Rev7 Trail, 20 km",
     "zone": "Vexin : Menucourt et Vaux-sur-Seine",
-    "type": "Tracé de course",
+    "type": "Aller simple, de gare à gare",
     "teste": false,
-    "distance_km": 19.6,
-    "dplus_m": 384,
+    "distance_km": 26.8,
+    "dplus_m": 545,
     "acces": {
       "depart": {
         "gare": "Vaux-sur-Seine",
-        "ligne": "Transilien J",
-        "distance": "2,3 km"
+        "ligne": "Transilien J"
+      },
+      "arrivee": {
+        "gare": "Cergy Le Haut",
+        "ligne": "RER A / Transilien L"
       }
     },
     "origine": {
@@ -782,23 +1351,38 @@
     },
     "gpx": "gpx/rev7-trail-20-km.gpx",
     "notes": [
-      "Gare la plus proche : Vaux-sur-Seine (Transilien J), à 2,3 km du départ.",
+      "Trace reprise pour partir de la gare de Vaux-sur-Seine et arriver à la gare de Cergy Le Haut : 7,2 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 19,6 km et 384 m D+ ; il reste téléchargeable sans les liaisons.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/rev7-trail-20-km.gpx",
+    "liaison": {
+      "m": 7216,
+      "depart_m": 3273,
+      "arrivee_m": 3943,
+      "dplus_m": 162,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 19.6,
+      "dplus_m": 384
+    }
   },
   {
     "id": "rev7-trail-13-km",
     "titre": "Rev7 Trail, 13 km",
     "zone": "Vexin : Menucourt et Vaux-sur-Seine",
-    "type": "Tracé de course",
+    "type": "Aller simple, de gare à gare",
     "teste": false,
-    "distance_km": 13.0,
-    "dplus_m": 248,
+    "distance_km": 20.2,
+    "dplus_m": 410,
     "acces": {
       "depart": {
         "gare": "Vaux-sur-Seine",
-        "ligne": "Transilien J",
-        "distance": "2,3 km"
+        "ligne": "Transilien J"
+      },
+      "arrivee": {
+        "gare": "Cergy Le Haut",
+        "ligne": "RER A / Transilien L"
       }
     },
     "origine": {
@@ -810,20 +1394,36 @@
     },
     "gpx": "gpx/rev7-trail-13-km.gpx",
     "notes": [
-      "Gare la plus proche : Vaux-sur-Seine (Transilien J), à 2,3 km du départ.",
+      "Trace reprise pour partir de la gare de Vaux-sur-Seine et arriver à la gare de Cergy Le Haut : 7,2 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 13,0 km et 248 m D+ ; il reste téléchargeable sans les liaisons.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/rev7-trail-13-km.gpx",
+    "liaison": {
+      "m": 7216,
+      "depart_m": 3273,
+      "arrivee_m": 3943,
+      "dplus_m": 162,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 13.0,
+      "dplus_m": 248
+    }
   },
   {
     "id": "maxicross-de-bouffemont-42-km",
     "titre": "Maxicross de Bouffémont, 42 km",
     "zone": "Forêt de Montmorency",
-    "type": "Tracé de course",
+    "type": "Tracé de course, depuis la gare",
     "teste": false,
-    "distance_km": 43.5,
-    "dplus_m": 1718,
+    "distance_km": 46.0,
+    "dplus_m": 1725,
     "acces": {
       "depart": {
+        "gare": "Bouffémont-Moisselles",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
         "gare": "Bouffémont-Moisselles",
         "ligne": "Transilien H"
       }
@@ -837,20 +1437,36 @@
     },
     "gpx": "gpx/maxicross-de-bouffemont-42-km.gpx",
     "notes": [
-      "Gare la plus proche : Bouffémont-Moisselles (Transilien H), distance au départ à vérifier.",
+      "Trace reprise pour partir de la gare de Bouffémont-Moisselles et y revenir : 2,5 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 43,5 km et 1718 m D+ ; il reste téléchargeable sans les liaisons.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/maxicross-de-bouffemont-42-km.gpx",
+    "liaison": {
+      "m": 2517,
+      "depart_m": 1258,
+      "arrivee_m": 1258,
+      "dplus_m": 5,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 43.5,
+      "dplus_m": 1718
+    }
   },
   {
     "id": "maxicross-de-bouffemont-30-km",
     "titre": "Maxicross de Bouffémont, 30 km",
     "zone": "Forêt de Montmorency",
-    "type": "Tracé de course",
+    "type": "Tracé de course, depuis la gare",
     "teste": false,
-    "distance_km": 31.3,
-    "dplus_m": 1285,
+    "distance_km": 33.8,
+    "dplus_m": 1290,
     "acces": {
       "depart": {
+        "gare": "Bouffémont-Moisselles",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
         "gare": "Bouffémont-Moisselles",
         "ligne": "Transilien H"
       }
@@ -864,23 +1480,38 @@
     },
     "gpx": "gpx/maxicross-de-bouffemont-30-km.gpx",
     "notes": [
-      "Gare la plus proche : Bouffémont-Moisselles (Transilien H), distance au départ à vérifier.",
+      "Trace reprise pour partir de la gare de Bouffémont-Moisselles et y revenir : 2,5 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 31,3 km et 1285 m D+ ; il reste téléchargeable sans les liaisons.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/maxicross-de-bouffemont-30-km.gpx",
+    "liaison": {
+      "m": 2470,
+      "depart_m": 1235,
+      "arrivee_m": 1235,
+      "dplus_m": 5,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 31.3,
+      "dplus_m": 1285
+    }
   },
   {
     "id": "trail-des-chataignes-36-km-les-chataignes",
     "titre": "Trail des Châtaignes, 36 km « Les Châtaignes »",
     "zone": "Buttes du Parisis (Val-d'Oise)",
-    "type": "Tracé de course",
+    "type": "Tracé de course, depuis la gare",
     "teste": false,
-    "distance_km": 36.1,
-    "dplus_m": 1153,
+    "distance_km": 38.6,
+    "dplus_m": 1215,
     "acces": {
       "depart": {
-        "gare": "Cormeilles-en-Parisis",
-        "ligne": "Transilien J",
-        "distance": "≈ 1,5 km"
+        "gare": "La Frette-Montigny",
+        "ligne": "Transilien J"
+      },
+      "arrivee": {
+        "gare": "La Frette-Montigny",
+        "ligne": "Transilien J"
       }
     },
     "origine": {
@@ -892,21 +1523,37 @@
     },
     "gpx": "gpx/trail-des-chataignes-36-km-les-chataignes.gpx",
     "notes": [
-      "Gare la plus proche : Cormeilles-en-Parisis (Transilien J), à ≈ 1,5 km du départ.",
+      "Trace reprise pour partir de la gare de La Frette-Montigny et y revenir : 2,5 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 36,1 km et 1153 m D+ ; il reste téléchargeable sans les liaisons.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/trail-des-chataignes-36-km-les-chataignes.gpx",
+    "liaison": {
+      "m": 2517,
+      "depart_m": 1258,
+      "arrivee_m": 1258,
+      "dplus_m": 61,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 36.1,
+      "dplus_m": 1153
+    }
   },
   {
     "id": "trail-du-josas-35-km",
     "titre": "Trail du Josas, 35 km",
     "zone": "Bois de Versailles : Jouy-en-Josas et Buc",
-    "type": "Tracé de course",
+    "type": "Tracé de course, depuis la gare",
     "teste": false,
-    "distance_km": 35.1,
-    "dplus_m": 1130,
+    "distance_km": 35.3,
+    "dplus_m": 1150,
     "acces": {
       "depart": {
-        "gare": "Jouy-en-Josas",
+        "gare": "Petit-Jouy-les-Loges",
+        "ligne": "Transilien V"
+      },
+      "arrivee": {
+        "gare": "Petit-Jouy-les-Loges",
         "ligne": "Transilien V"
       }
     },
@@ -919,9 +1566,21 @@
     },
     "gpx": "gpx/trail-du-josas-35-km.gpx",
     "notes": [
-      "Gare la plus proche : Jouy-en-Josas (Transilien V), distance au départ à vérifier.",
+      "Trace reprise pour partir de la gare de Petit-Jouy-les-Loges et y revenir : 210 m de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 35,1 km et 1130 m D+ ; il reste téléchargeable sans les liaisons.",
       "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées."
-    ]
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/trail-du-josas-35-km.gpx",
+    "liaison": {
+      "m": 212,
+      "depart_m": 106,
+      "arrivee_m": 106,
+      "dplus_m": 21,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 35.1,
+      "dplus_m": 1130
+    }
   },
   {
     "id": "bedoin-sainte-colombe",

@@ -7,7 +7,18 @@
   </metadata>
   <trk>
     <name>Circuit de découverte des points de vue</name>
+    <desc>Circuit de découverte des points de vue. Trace + accès en train depuis la gare de Fontainebleau Avon : 10,3 km · 135 m D+ · 13 m D+/km. Trace seule : 10,0 km · 128 m D+ · 13 m D+/km.</desc>
     <trkseg>
+      <trkpt lat="48.416320" lon="2.726970"><ele>78.0</ele></trkpt>
+      <trkpt lat="48.416730" lon="2.727140"><ele>79.0</ele></trkpt>
+      <trkpt lat="48.416700" lon="2.727300"><ele>81.0</ele></trkpt>
+      <trkpt lat="48.416970" lon="2.727410"><ele>82.0</ele></trkpt>
+      <trkpt lat="48.417440" lon="2.727160"><ele>81.0</ele></trkpt>
+      <trkpt lat="48.417510" lon="2.726820"><ele>84.0</ele></trkpt>
+      <trkpt lat="48.417510" lon="2.726820"><ele>84.7</ele></trkpt>
+      <trkpt lat="48.417180" lon="2.725670"><ele>85.6</ele></trkpt>
+      <trkpt lat="48.417130" lon="2.725310"><ele>85.1</ele></trkpt>
+      <trkpt lat="48.417160" lon="2.725160"><ele>85.6</ele></trkpt>
       <trkpt lat="48.417240" lon="2.725030"><ele>86.6</ele></trkpt>
       <trkpt lat="48.417570" lon="2.723840"><ele>92.0</ele></trkpt>
       <trkpt lat="48.417900" lon="2.723180"><ele>95.8</ele></trkpt>
@@ -209,10 +220,12 @@
       <trkpt lat="48.417750" lon="2.726870"><ele>84.8</ele></trkpt>
       <trkpt lat="48.417610" lon="2.726920"><ele>84.4</ele></trkpt>
       <trkpt lat="48.417510" lon="2.726820"><ele>84.7</ele></trkpt>
-      <trkpt lat="48.417180" lon="2.725670"><ele>85.6</ele></trkpt>
-      <trkpt lat="48.417130" lon="2.725310"><ele>85.1</ele></trkpt>
-      <trkpt lat="48.417160" lon="2.725160"><ele>85.6</ele></trkpt>
-      <trkpt lat="48.417240" lon="2.725030"><ele>86.6</ele></trkpt>
+      <trkpt lat="48.417510" lon="2.726820"><ele>84.0</ele></trkpt>
+      <trkpt lat="48.417440" lon="2.727160"><ele>81.0</ele></trkpt>
+      <trkpt lat="48.416970" lon="2.727410"><ele>82.0</ele></trkpt>
+      <trkpt lat="48.416700" lon="2.727300"><ele>81.0</ele></trkpt>
+      <trkpt lat="48.416730" lon="2.727140"><ele>79.0</ele></trkpt>
+      <trkpt lat="48.416320" lon="2.726970"><ele>78.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

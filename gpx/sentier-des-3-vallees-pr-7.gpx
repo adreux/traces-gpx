@@ -7,7 +7,9 @@
   </metadata>
   <trk>
     <name>Sentier des 3 Vallées (PR 7)</name>
+    <desc>Sentier des 3 Vallées (PR 7). Trace + accès en train depuis la gare de Mairie d'Issy : 28,8 km · 480 m D+ · 17 m D+/km. Trace seule : 28,7 km · 480 m D+ · 17 m D+/km.</desc>
     <trkseg>
+      <trkpt lat="48.824310" lon="2.273670"><ele>35.4</ele></trkpt>
       <trkpt lat="48.824590" lon="2.273400"><ele>35.4</ele></trkpt>
       <trkpt lat="48.824920" lon="2.273120"><ele>34.9</ele></trkpt>
       <trkpt lat="48.825430" lon="2.273250"><ele>33.5</ele></trkpt>
@@ -753,6 +755,10 @@
       <trkpt lat="48.734810" lon="2.272240"><ele>72.3</ele></trkpt>
       <trkpt lat="48.734780" lon="2.272430"><ele>72.5</ele></trkpt>
       <trkpt lat="48.734800" lon="2.272700"><ele>72.5</ele></trkpt>
+      <trkpt lat="48.734800" lon="2.272700"><ele>73.0</ele></trkpt>
+      <trkpt lat="48.734790" lon="2.272900"><ele>74.0</ele></trkpt>
+      <trkpt lat="48.735090" lon="2.273460"><ele>74.0</ele></trkpt>
+      <trkpt lat="48.735130" lon="2.273890"><ele>74.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>

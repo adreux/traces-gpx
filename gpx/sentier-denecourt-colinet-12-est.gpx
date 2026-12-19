@@ -7,8 +7,31 @@
   </metadata>
   <trk>
     <name>Sentier Denecourt-Colinet 12 Est</name>
+    <desc>Sentier Denecourt-Colinet 12 Est. Trace + accès en train depuis la gare de Bois-le-Roi : 13,0 km · 175 m D+ · 13 m D+/km. Trace seule : 8,1 km · 162 m D+ · 20 m D+/km.</desc>
     <trkseg>
-      <trkpt lat="48.458260" lon="2.700000"><ele>82.4</ele></trkpt>
+      <trkpt lat="48.475530" lon="2.692020"><ele>77.0</ele></trkpt>
+      <trkpt lat="48.475690" lon="2.692250"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.475060" lon="2.693340"><ele>73.0</ele></trkpt>
+      <trkpt lat="48.474880" lon="2.693370"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.474450" lon="2.692970"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.473130" lon="2.692620"><ele>82.0</ele></trkpt>
+      <trkpt lat="48.469670" lon="2.681570"><ele>87.0</ele></trkpt>
+      <trkpt lat="48.463470" lon="2.686360"><ele>83.0</ele></trkpt>
+      <trkpt lat="48.460670" lon="2.683010"><ele>84.0</ele></trkpt>
+      <trkpt lat="48.460670" lon="2.683010"><ele>83.9</ele></trkpt>
+      <trkpt lat="48.459780" lon="2.689200"><ele>84.6</ele></trkpt>
+      <trkpt lat="48.458590" lon="2.689180"><ele>87.5</ele></trkpt>
+      <trkpt lat="48.458420" lon="2.689180"><ele>90.7</ele></trkpt>
+      <trkpt lat="48.458150" lon="2.689330"><ele>97.2</ele></trkpt>
+      <trkpt lat="48.458020" lon="2.689290"><ele>97.0</ele></trkpt>
+      <trkpt lat="48.457470" lon="2.690020"><ele>93.0</ele></trkpt>
+      <trkpt lat="48.458050" lon="2.691350"><ele>92.0</ele></trkpt>
+      <trkpt lat="48.458030" lon="2.692250"><ele>91.0</ele></trkpt>
+      <trkpt lat="48.457850" lon="2.693010"><ele>89.0</ele></trkpt>
+      <trkpt lat="48.457950" lon="2.693790"><ele>85.0</ele></trkpt>
+      <trkpt lat="48.458350" lon="2.695110"><ele>83.0</ele></trkpt>
+      <trkpt lat="48.458860" lon="2.695910"><ele>83.0</ele></trkpt>
+      <trkpt lat="48.458260" lon="2.700000"><ele>83.0</ele></trkpt>
       <trkpt lat="48.458860" lon="2.695910"><ele>82.4</ele></trkpt>
       <trkpt lat="48.458350" lon="2.695110"><ele>83.1</ele></trkpt>
       <trkpt lat="48.458230" lon="2.694600"><ele>83.3</ele></trkpt>
@@ -249,10 +272,15 @@
       <trkpt lat="48.460410" lon="2.682680"><ele>84.1</ele></trkpt>
       <trkpt lat="48.460510" lon="2.682720"><ele>83.9</ele></trkpt>
       <trkpt lat="48.460670" lon="2.683010"><ele>83.9</ele></trkpt>
-      <trkpt lat="48.459780" lon="2.689200"><ele>84.6</ele></trkpt>
-      <trkpt lat="48.458590" lon="2.689180"><ele>87.5</ele></trkpt>
-      <trkpt lat="48.458420" lon="2.689180"><ele>90.7</ele></trkpt>
-      <trkpt lat="48.458150" lon="2.689330"><ele>97.2</ele></trkpt>
+      <trkpt lat="48.460670" lon="2.683010"><ele>84.0</ele></trkpt>
+      <trkpt lat="48.463470" lon="2.686360"><ele>83.0</ele></trkpt>
+      <trkpt lat="48.469670" lon="2.681570"><ele>87.0</ele></trkpt>
+      <trkpt lat="48.473130" lon="2.692620"><ele>82.0</ele></trkpt>
+      <trkpt lat="48.474450" lon="2.692970"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.474880" lon="2.693370"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.475060" lon="2.693340"><ele>73.0</ele></trkpt>
+      <trkpt lat="48.475690" lon="2.692250"><ele>75.0</ele></trkpt>
+      <trkpt lat="48.475530" lon="2.692020"><ele>77.0</ele></trkpt>
     </trkseg>
   </trk>
 </gpx>
