@@ -1701,5 +1701,381 @@
       "Hors jour de course, le balisage n'est plus en place. Parc national : reste sur les sentiers ; de juin à septembre, l'accès aux massifs peut être fermé selon le risque d'incendie (vérifie la carte de la préfecture la veille).",
       "Distance et dénivelé affichés par Trace de Trail."
     ]
+  },
+  {
+    "id": "les-40-bosses-boucle-20-km-a",
+    "titre": "Les 40 Bosses, boucle 20 km A",
+    "zone": "Forêt de Montmorency",
+    "type": "Boucle depuis la gare",
+    "teste": false,
+    "resume": "Boucle de 20 km taillée dans le parcours des 40 Bosses, sans repasser deux fois au même endroit : une suite de bosses courtes et raides en forêt de Montmorency, au-dessus de Saint-Leu.",
+    "acces": {
+      "depart": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      }
+    },
+    "distance_km": 22.1,
+    "dplus_m": 765,
+    "origine": {
+      "type": "course",
+      "course": "Les 40 Bosses",
+      "organisation": "l'association Saint-Leu-Outdoor",
+      "lien": "https://les40bosses.fr",
+      "detail": "Boucle tirée du parcours officiel 2026 du Monstre (120 km), publié sur Trace de Trail. GPX officiel : https://tracedetrail.fr/fr/trace/368569. Tracé recalé sur OpenStreetMap avec BRouter, altitude IGN RGE ALTI."
+    },
+    "gpx": "gpx/les-40-bosses-boucle-20-km-a.gpx",
+    "notes": [
+      "Trace reprise pour partir de la gare de Saint-Leu-la-Forêt et y revenir : 1,1 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 21,0 km et 760 m D+ ; il reste téléchargeable sans les liaisons.",
+      "Tracé vérifié chemin par chemin : il suit les voies OpenStreetMap ouvertes à pied (recalage BRouter, profil randonnée), sauf 1 sentier absent d'OpenStreetMap mais cartographié par l'IGN comme chemin public (200 m). 2 passages où le tracé de course sortait des chemins cartographiés (champ, jardin, sente non cartographiée) sont redessinés sur le chemin voisin (écart max 54 m). 86 % du parcours sur sentiers et chemins forestiers, le reste sur des rues et petites routes.",
+      "D+ calculé comme sur le reste du site (altimétrie IGN, seuil de 3 m). Ce parcours enchaîne des dizaines de petites bosses que le seuil efface en partie : sans seuil, l'IGN donne environ 870 m D+.",
+      "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées.",
+      "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/les-40-bosses-boucle-20-km-a.gpx",
+    "liaison": {
+      "m": 1085,
+      "depart_m": 542,
+      "arrivee_m": 542,
+      "dplus_m": 7,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 21.0,
+      "dplus_m": 760
+    }
+  },
+  {
+    "id": "les-40-bosses-boucle-20-km-b",
+    "titre": "Les 40 Bosses, boucle 20 km B (aller-retour sur les bosses)",
+    "zone": "Forêt de Montmorency",
+    "type": "Boucle depuis la gare",
+    "teste": false,
+    "resume": "20 km sur le secteur le plus bossu des 40 Bosses, parcouru à l'aller puis au retour (environ 6,5 km dans chaque sens) : le format qui empile le plus de dénivelé sur 20 km.",
+    "acces": {
+      "depart": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      }
+    },
+    "distance_km": 22.1,
+    "dplus_m": 920,
+    "origine": {
+      "type": "course",
+      "course": "Les 40 Bosses",
+      "organisation": "l'association Saint-Leu-Outdoor",
+      "lien": "https://les40bosses.fr",
+      "detail": "Boucle tirée du parcours officiel 2026 du Monstre (120 km), publié sur Trace de Trail. GPX officiel : https://tracedetrail.fr/fr/trace/368569. Tracé recalé sur OpenStreetMap avec BRouter, altitude IGN RGE ALTI."
+    },
+    "gpx": "gpx/les-40-bosses-boucle-20-km-b.gpx",
+    "notes": [
+      "Trace reprise pour partir de la gare de Saint-Leu-la-Forêt et y revenir : 1,1 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 21,0 km et 915 m D+ ; il reste téléchargeable sans les liaisons.",
+      "Tracé vérifié chemin par chemin : il suit les voies OpenStreetMap ouvertes à pied (recalage BRouter, profil randonnée), sauf 2 sentiers absents d'OpenStreetMap mais cartographiés par l'IGN comme chemins publics (290 m). 1 passage où le tracé de course sortait des chemins cartographiés (champ, jardin, sente non cartographiée) est redessiné sur le chemin voisin (écart max 42 m). 82 % du parcours sur sentiers et chemins forestiers, le reste sur des rues et petites routes.",
+      "D+ calculé comme sur le reste du site (altimétrie IGN, seuil de 3 m). Ce parcours enchaîne des dizaines de petites bosses que le seuil efface en partie : sans seuil, l'IGN donne environ 1 030 m D+.",
+      "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées.",
+      "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/les-40-bosses-boucle-20-km-b.gpx",
+    "liaison": {
+      "m": 1085,
+      "depart_m": 542,
+      "arrivee_m": 542,
+      "dplus_m": 7,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 21.0,
+      "dplus_m": 915
+    }
+  },
+  {
+    "id": "les-40-bosses-30-km",
+    "titre": "Les 40 Bosses, format 30 km",
+    "zone": "Forêt de Montmorency",
+    "type": "Boucle depuis la gare",
+    "teste": false,
+    "resume": "Les 28 premiers kilomètres du Monstre, puis retour direct à Saint-Leu par les sentiers pour rejoindre les derniers hectomètres du parcours.",
+    "acces": {
+      "depart": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      }
+    },
+    "distance_km": 31.8,
+    "dplus_m": 1085,
+    "origine": {
+      "type": "course",
+      "course": "Les 40 Bosses",
+      "organisation": "l'association Saint-Leu-Outdoor",
+      "lien": "https://les40bosses.fr",
+      "detail": "Variante raccourcie du parcours officiel 2026 du Monstre : km 0 à 27,8 du tracé officiel, puis raccourci sur sentier jusqu'au km 121,9 et l'arrivée. GPX officiel : https://tracedetrail.fr/fr/trace/368569. Tracé recalé sur OpenStreetMap avec BRouter, altitude IGN RGE ALTI."
+    },
+    "gpx": "gpx/les-40-bosses-30-km.gpx",
+    "notes": [
+      "Trace reprise pour partir de la gare de Saint-Leu-la-Forêt et y revenir : 1,1 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 30,7 km et 1080 m D+ ; il reste téléchargeable sans les liaisons.",
+      "Tracé vérifié chemin par chemin : il suit les voies OpenStreetMap ouvertes à pied (recalage BRouter, profil randonnée). 3 passages où le tracé de course sortait des chemins cartographiés (champ, jardin, sente non cartographiée) sont redessinés sur le chemin voisin (écart max 55 m). 78 % du parcours sur sentiers et chemins forestiers, le reste sur des rues et petites routes.",
+      "D+ calculé comme sur le reste du site (altimétrie IGN, seuil de 3 m). Ce parcours enchaîne des dizaines de petites bosses que le seuil efface en partie : sans seuil, l'IGN donne environ 1 210 m D+.",
+      "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées.",
+      "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/les-40-bosses-30-km.gpx",
+    "liaison": {
+      "m": 1071,
+      "depart_m": 535,
+      "arrivee_m": 535,
+      "dplus_m": 6,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 30.7,
+      "dplus_m": 1080
+    }
+  },
+  {
+    "id": "les-40-bosses-boucle-2-du-monstre-45-km",
+    "titre": "Les 40 Bosses, 2e boucle du Monstre (45 km)",
+    "zone": "Forêt de Montmorency",
+    "type": "Tracé de course, depuis la gare",
+    "teste": false,
+    "resume": "La seconde boucle du Monstre, après le passage au gymnase des Dourdains : 45 km de bosses en forêt de Montmorency, retour à Saint-Leu.",
+    "acces": {
+      "depart": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      }
+    },
+    "distance_km": 47.6,
+    "dplus_m": 1520,
+    "origine": {
+      "type": "course",
+      "course": "Les 40 Bosses",
+      "organisation": "l'association Saint-Leu-Outdoor",
+      "lien": "https://les40bosses.fr",
+      "detail": "Parcours officiel 2026 du Monstre (120 km, 4 900 m D+ annoncés) publié par l'organisation sur Trace de Trail : km 74,1 à 120,8, la seconde des deux boucles. GPX officiel : https://tracedetrail.fr/fr/trace/368569. Tracé recalé sur OpenStreetMap avec BRouter, altitude IGN RGE ALTI."
+    },
+    "gpx": "gpx/les-40-bosses-boucle-2-du-monstre-45-km.gpx",
+    "notes": [
+      "Trace reprise pour partir de la gare de Saint-Leu-la-Forêt et y revenir : 1,1 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 46,5 km et 1510 m D+ ; il reste téléchargeable sans les liaisons.",
+      "Tracé vérifié chemin par chemin : il suit les voies OpenStreetMap ouvertes à pied (recalage BRouter, profil randonnée), sauf 7 sentiers absents d'OpenStreetMap mais cartographiés par l'IGN comme chemins publics (1,6 km). 11 passages où le tracé de course sortait des chemins cartographiés (champ, jardin, sente non cartographiée) sont redessinés sur le chemin voisin (écart max 174 m). 87 % du parcours sur sentiers et chemins forestiers, le reste sur des rues et petites routes.",
+      "D+ calculé comme sur le reste du site (altimétrie IGN, seuil de 3 m). Ce parcours enchaîne des dizaines de petites bosses que le seuil efface en partie : sans seuil, l'IGN donne environ 1 770 m D+.",
+      "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées.",
+      "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/les-40-bosses-boucle-2-du-monstre-45-km.gpx",
+    "liaison": {
+      "m": 1141,
+      "depart_m": 571,
+      "arrivee_m": 571,
+      "dplus_m": 9,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 46.5,
+      "dplus_m": 1510
+    }
+  },
+  {
+    "id": "les-40-bosses-60-km",
+    "titre": "Les 40 Bosses, format 60 km",
+    "zone": "Forêt de Montmorency",
+    "type": "Boucle depuis la gare",
+    "teste": false,
+    "resume": "La moitié du Monstre : les 31 premiers kilomètres du parcours, puis un raccourci par les sentiers pour reprendre le tracé au km 95 et finir comme la course.",
+    "acces": {
+      "depart": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      }
+    },
+    "distance_km": 61.5,
+    "dplus_m": 2085,
+    "origine": {
+      "type": "course",
+      "course": "Les 40 Bosses",
+      "organisation": "l'association Saint-Leu-Outdoor",
+      "lien": "https://les40bosses.fr",
+      "detail": "Variante raccourcie du parcours officiel 2026 du Monstre : km 0 à 31,5 du tracé officiel, puis raccourci sur sentier jusqu'au km 95,5 et la suite jusqu'à l'arrivée. GPX officiel : https://tracedetrail.fr/fr/trace/368569. Tracé recalé sur OpenStreetMap avec BRouter, altitude IGN RGE ALTI."
+    },
+    "gpx": "gpx/les-40-bosses-60-km.gpx",
+    "notes": [
+      "Trace reprise pour partir de la gare de Saint-Leu-la-Forêt et y revenir : 1,1 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 60,4 km et 2080 m D+ ; il reste téléchargeable sans les liaisons.",
+      "Tracé vérifié chemin par chemin : il suit les voies OpenStreetMap ouvertes à pied (recalage BRouter, profil randonnée), sauf 2 sentiers absents d'OpenStreetMap mais cartographiés par l'IGN comme chemins publics (400 m). 6 passages où le tracé de course sortait des chemins cartographiés (champ, jardin, sente non cartographiée) sont redessinés sur le chemin voisin (écart max 194 m). 82 % du parcours sur sentiers et chemins forestiers, le reste sur des rues et petites routes.",
+      "D+ calculé comme sur le reste du site (altimétrie IGN, seuil de 3 m). Ce parcours enchaîne des dizaines de petites bosses que le seuil efface en partie : sans seuil, l'IGN donne environ 2 410 m D+.",
+      "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées.",
+      "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/les-40-bosses-60-km.gpx",
+    "liaison": {
+      "m": 1071,
+      "depart_m": 535,
+      "arrivee_m": 535,
+      "dplus_m": 6,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 60.4,
+      "dplus_m": 2080
+    }
+  },
+  {
+    "id": "les-40-bosses-boucle-1-du-monstre-75-km",
+    "titre": "Les 40 Bosses, 1re boucle du Monstre (75 km)",
+    "zone": "Forêt de Montmorency",
+    "type": "Tracé de course, depuis la gare",
+    "teste": false,
+    "resume": "La première boucle du Monstre, de Saint-Leu au gymnase des Dourdains : 75 km qui font le tour des bosses de la forêt de Montmorency.",
+    "acces": {
+      "depart": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      }
+    },
+    "distance_km": 75.8,
+    "dplus_m": 2390,
+    "origine": {
+      "type": "course",
+      "course": "Les 40 Bosses",
+      "organisation": "l'association Saint-Leu-Outdoor",
+      "lien": "https://les40bosses.fr",
+      "detail": "Parcours officiel 2026 du Monstre (120 km, 4 900 m D+ annoncés) publié par l'organisation sur Trace de Trail : km 0 à 74,1, la première des deux boucles. GPX officiel : https://tracedetrail.fr/fr/trace/368569. Tracé recalé sur OpenStreetMap avec BRouter, altitude IGN RGE ALTI."
+    },
+    "gpx": "gpx/les-40-bosses-boucle-1-du-monstre-75-km.gpx",
+    "notes": [
+      "Trace reprise pour partir de la gare de Saint-Leu-la-Forêt et y revenir : 1,1 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 74,7 km et 2385 m D+ ; il reste téléchargeable sans les liaisons.",
+      "Tracé vérifié chemin par chemin : il suit les voies OpenStreetMap ouvertes à pied (recalage BRouter, profil randonnée), sauf 5 sentiers absents d'OpenStreetMap mais cartographiés par l'IGN comme chemins publics (1,1 km). 13 passages où le tracé de course sortait des chemins cartographiés (champ, jardin, sente non cartographiée) sont redessinés sur le chemin voisin (écart max 172 m). 83 % du parcours sur sentiers et chemins forestiers, le reste sur des rues et petites routes.",
+      "D+ calculé comme sur le reste du site (altimétrie IGN, seuil de 3 m). Ce parcours enchaîne des dizaines de petites bosses que le seuil efface en partie : sans seuil, l'IGN donne environ 2 750 m D+.",
+      "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées.",
+      "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/les-40-bosses-boucle-1-du-monstre-75-km.gpx",
+    "liaison": {
+      "m": 1071,
+      "depart_m": 535,
+      "arrivee_m": 535,
+      "dplus_m": 6,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 74.7,
+      "dplus_m": 2385
+    }
+  },
+  {
+    "id": "les-40-bosses-100-km",
+    "titre": "Les 40 Bosses, format 100 km",
+    "zone": "Forêt de Montmorency",
+    "type": "Boucle depuis la gare",
+    "teste": false,
+    "resume": "Le Monstre sans ses 26 premiers kilomètres : on rejoint le tracé au km 27 par un raccourci, puis on suit la course jusqu'à l'arrivée.",
+    "acces": {
+      "depart": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      }
+    },
+    "distance_km": 99.9,
+    "dplus_m": 3260,
+    "origine": {
+      "type": "course",
+      "course": "Les 40 Bosses",
+      "organisation": "l'association Saint-Leu-Outdoor",
+      "lien": "https://les40bosses.fr",
+      "detail": "Variante raccourcie du parcours officiel 2026 du Monstre : km 0 à 0,9 du tracé officiel, raccourci sur sentier jusqu'au km 26,9, puis la suite du tracé jusqu'à l'arrivée. GPX officiel : https://tracedetrail.fr/fr/trace/368569. Tracé recalé sur OpenStreetMap avec BRouter, altitude IGN RGE ALTI."
+    },
+    "gpx": "gpx/les-40-bosses-100-km.gpx",
+    "notes": [
+      "Trace reprise pour partir de la gare de Saint-Leu-la-Forêt et y revenir : 1,1 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 98,8 km et 3255 m D+ ; il reste téléchargeable sans les liaisons.",
+      "Tracé vérifié chemin par chemin : il suit les voies OpenStreetMap ouvertes à pied (recalage BRouter, profil randonnée), sauf 6 sentiers absents d'OpenStreetMap mais cartographiés par l'IGN comme chemins publics (1,3 km). 5 passages où le tracé de course sortait des chemins cartographiés (champ, jardin, sente non cartographiée) sont redessinés sur le chemin voisin (écart max 35 m). 84 % du parcours sur sentiers et chemins forestiers, le reste sur des rues et petites routes.",
+      "D+ calculé comme sur le reste du site (altimétrie IGN, seuil de 3 m). Ce parcours enchaîne des dizaines de petites bosses que le seuil efface en partie : sans seuil, l'IGN donne environ 3 770 m D+.",
+      "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées.",
+      "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/les-40-bosses-100-km.gpx",
+    "liaison": {
+      "m": 1071,
+      "depart_m": 535,
+      "arrivee_m": 535,
+      "dplus_m": 6,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 98.8,
+      "dplus_m": 3255
+    }
+  },
+  {
+    "id": "les-40-bosses-le-monstre-120-km",
+    "titre": "Les 40 Bosses, Le Monstre (120 km)",
+    "zone": "Forêt de Montmorency",
+    "type": "Tracé de course, depuis la gare",
+    "teste": false,
+    "resume": "Le parcours complet du Monstre, l'ultra des 40 Bosses : deux boucles de 75 et 45 km en forêt de Montmorency au départ de Saint-Leu-la-Forêt.",
+    "acces": {
+      "depart": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      },
+      "arrivee": {
+        "gare": "Saint-Leu-la-Forêt",
+        "ligne": "Transilien H"
+      }
+    },
+    "distance_km": 121.9,
+    "dplus_m": 3895,
+    "origine": {
+      "type": "course",
+      "course": "Les 40 Bosses",
+      "organisation": "l'association Saint-Leu-Outdoor",
+      "lien": "https://les40bosses.fr",
+      "detail": "Parcours officiel 2026 du Monstre (120 km, 4 900 m D+ annoncés) publié par l'organisation sur Trace de Trail. GPX officiel : https://tracedetrail.fr/fr/trace/368569. Tracé recalé sur OpenStreetMap avec BRouter, altitude IGN RGE ALTI."
+    },
+    "gpx": "gpx/les-40-bosses-le-monstre-120-km.gpx",
+    "notes": [
+      "Trace reprise pour partir de la gare de Saint-Leu-la-Forêt et y revenir : 1,1 km de liaison à pied au total, comptés dans la distance et le dénivelé (itinéraire calculé avec BRouter sur OpenStreetMap). Le tracé d'origine fait 120,8 km et 3890 m D+ ; il reste téléchargeable sans les liaisons.",
+      "Tracé vérifié chemin par chemin : il suit les voies OpenStreetMap ouvertes à pied (recalage BRouter, profil randonnée), sauf 12 sentiers absents d'OpenStreetMap mais cartographiés par l'IGN comme chemins publics (2,7 km). 22 passages où le tracé de course sortait des chemins cartographiés (champ, jardin, sente non cartographiée) sont redessinés sur le chemin voisin (écart max 174 m). 85 % du parcours sur sentiers et chemins forestiers, le reste sur des rues et petites routes.",
+      "D+ calculé comme sur le reste du site (altimétrie IGN, seuil de 3 m). Ce parcours enchaîne des dizaines de petites bosses que le seuil efface en partie : sans seuil, l'IGN donne environ 4 520 m D+ (4 900 m annoncés pour le Monstre).",
+      "Hors jour de course, le balisage n'est plus en place : suis le GPX et respecte les propriétés privées.",
+      "Distance et dénivelé calculés sur le tracé (altimétrie IGN) : ta montre peut donner 5 à 15 % d'écart."
+    ],
+    "gpx_sans_liaison": "gpx/sans-liaison/les-40-bosses-le-monstre-120-km.gpx",
+    "liaison": {
+      "m": 1071,
+      "depart_m": 535,
+      "arrivee_m": 535,
+      "dplus_m": 6,
+      "source": "BRouter (OpenStreetMap)"
+    },
+    "trace_seule": {
+      "distance_km": 120.8,
+      "dplus_m": 3890
+    }
   }
 ]
