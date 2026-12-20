@@ -388,9 +388,10 @@ async function renderIndex() {
     const halo = L.polyline(r.v.trace, { color: dark ? "#000" : "#fff", weight: 7, opacity: 0.95, interactive: false });
     const line = L.polyline(r.v.trace, { color, weight: 4, opacity: 0.95 });
     const start = L.circleMarker(r.v.trace[0], { radius: 5, color: dark ? "#000" : "#fff", weight: 2, fillColor: color, fillOpacity: 1 });
-    const popup = `<div class="pop"><b>${esc(r.titre)}</b><br>${fmtKm(r.distance_km)} km · ${Math.round(r.dplus_m)} m D+<br>
+    const href = `parcours.html?id=${encodeURIComponent(r.id)}`;
+    const popup = `<div class="pop"><a class="pop-titre" href="${href}">${esc(r.titre)}</a>${fmtKm(r.distance_km)} km · ${Math.round(r.dplus_m)} m D+<br>
       <span class="meta">${esc(r.v.statut_libelle)}${r.teste ? " · ✓ testé" : ""}</span><br>
-      <a href="parcours.html?id=${encodeURIComponent(r.id)}">Voir le parcours →</a></div>`;
+      <a href="${href}">Voir le parcours →</a></div>`;
     [line, start].forEach((l) => {
       l.bindPopup(popup);
       l.bindTooltip(esc(r.titre), { sticky: true, direction: "top", className: "trace-tip" });

@@ -246,6 +246,8 @@ footer.site a { color: #fff; }
 .pop { font: 14px/1.45 "Manrope", sans-serif; }
 .pop b { font-size: 15px; }
 .pop a { font-weight: 800; color: var(--moss); }
+.pop a.pop-titre { display: block; font-size: 15px; color: var(--ink); text-decoration: none; }
+.pop a.pop-titre:hover, .pop a.pop-titre:focus-visible { color: var(--moss); text-decoration: underline; }
 .leaflet-popup-content-wrapper { border-radius: 14px; }
 @media (prefers-color-scheme: dark) {
   .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--card); color: var(--ink); }
