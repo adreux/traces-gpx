@@ -276,7 +276,14 @@ footer.site a { color: #fff; }
 .credit { background: var(--credit-bg); border-left: 4px solid var(--fern); border-radius: 0 10px 10px 0; padding: 10px 14px; font-size: 15px; }
 #map { height: 480px; border-radius: var(--radius); border: 1px solid var(--line); margin: 22px 0 12px; box-shadow: var(--shadow); }
 .profile { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px 8px; box-shadow: var(--shadow); }
-.profile svg { width: 100%; height: auto; display: block; }
+.profile { position: relative; }
+.profile svg { width: 100%; height: auto; display: block; cursor: crosshair; touch-action: pan-y; }
+.profile .prof-ligne { stroke: var(--ink); stroke-opacity: 0.45; stroke-width: 2; }
+.profile .prof-point { fill: #26331c; stroke: #fff; stroke-width: 3; }
+.carte-curseur { filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.55)); }
+.profile .prof-info { position: absolute; top: 6px; transform: translateX(-50%); background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 8px;
+  padding: 3px 9px; font: 600 13px "Manrope", sans-serif; white-space: nowrap; pointer-events: none; box-shadow: var(--shadow); }
+.profile .prof-info[hidden] { display: none; }
 .profile .axis { fill: var(--muted); font-size: 26px; font-family: "Manrope", sans-serif; font-weight: 600; }
 .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 20px 0; }
 .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow); }

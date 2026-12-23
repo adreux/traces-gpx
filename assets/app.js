@@ -635,13 +635,62 @@ function profileSvg(pts) {
   }
   ticks += `<text class="axis" x="${padL - 10}" y="${y(hi) + 8}" text-anchor="end">${hi} m</text>`;
   ticks += `<text class="axis" x="${padL - 10}" y="${y(lo)}" text-anchor="end">${lo} m</text>`;
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Profil altimétrique">
+  // data-* : de quoi retrouver le kilomètre et l'altitude sous la souris (voir brancherProfil)
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Profil altimétrique : survole-le pour situer le point sur la carte"
+      data-w="${W}" data-h="${H}" data-padl="${padL}" data-padt="${padT}" data-padb="${padB}" data-maxd="${maxD}" data-lo="${lo}" data-hi="${hi}">
     <path d="${area}" fill="#5f7f3f" fill-opacity="0.22"/>
     <path d="${line}" fill="none" stroke="#3f5a2b" stroke-width="3"/>
     <line x1="${x(0)}" x2="${x(maxD)}" y1="${H - padB}" y2="${H - padB}" stroke="currentColor" stroke-opacity="0.2"/>
-    ${ticks}</svg>${missing ? `<p class="meta" style="margin:4px 0 6px">Altitude non mesurée sur les portions laissées vides.</p>` : ""}`;
+    ${ticks}
+    <g class="prof-curseur" visibility="hidden"><line class="prof-ligne" y1="${padT}" y2="${H - padB}"/><circle class="prof-point" r="9"/></g>
+    </svg><div class="prof-info" hidden></div>${missing ? `<p class="meta" style="margin:4px 0 6px">Altitude non mesurée sur les portions laissées vides.</p>` : ""}`;
 }
 
+
+// Point du tracé à la distance d (m) depuis le départ, interpolé entre deux points du GPX.
+function pointA(pts, d) {
+  let lo = 0, hi = pts.length - 1;
+  while (hi - lo > 1) { const m = (lo + hi) >> 1; if (pts[m].d <= d) lo = m; else hi = m; }
+  const a = pts[lo], b = pts[hi], t = b.d > a.d ? Math.min(1, Math.max(0, (d - a.d) / (b.d - a.d))) : 0;
+  const ele = Number.isNaN(a.ele) || Number.isNaN(b.ele) ? NaN : a.ele + t * (b.ele - a.ele);
+  return { lat: a.lat + t * (b.lat - a.lat), lon: a.lon + t * (b.lon - a.lon), ele, d };
+}
+
+// Survol du profil : un curseur sur le profil (km, altitude, pente sur 100 m) et un point au même endroit sur la carte.
+function brancherProfil(conteneur, getPts, onPoint) {
+  const montrer = (ev) => {
+    const svg = conteneur.querySelector("svg"), pts = getPts();
+    if (!svg || !svg.dataset.maxd || !pts) return;
+    const g = svg.dataset, W = +g.w, H = +g.h, padL = +g.padl, padT = +g.padt, padB = +g.padb, maxD = +g.maxd, lo = +g.lo, hi = +g.hi;
+    const r = svg.getBoundingClientRect(), k = r.width / W;
+    const vx = (ev.clientX - r.left) / k;
+    const d = Math.max(0, Math.min(maxD, ((vx - padL) / (W - padL - 10)) * maxD));
+    const p = pointA(pts, d);
+    const x = padL + (d / maxD) * (W - padL - 10);
+    const cur = svg.querySelector(".prof-curseur"), info = conteneur.querySelector(".prof-info");
+    cur.setAttribute("visibility", "visible");
+    cur.querySelector("line").setAttribute("x1", x); cur.querySelector("line").setAttribute("x2", x);
+    const rond = cur.querySelector("circle");
+    if (Number.isNaN(p.ele)) rond.setAttribute("visibility", "hidden");
+    else { rond.setAttribute("visibility", "visible"); rond.setAttribute("cx", x); rond.setAttribute("cy", padT + (1 - (p.ele - lo) / (hi - lo)) * (H - padT - padB)); }
+    // pente moyenne sur 100 m autour du point (50 m de chaque côté)
+    const avant = pointA(pts, Math.max(0, d - 50)), apres = pointA(pts, Math.min(maxD, d + 50));
+    const pente = apres.d > avant.d && !Number.isNaN(avant.ele) && !Number.isNaN(apres.ele) ? Math.round(((apres.ele - avant.ele) / (apres.d - avant.d)) * 100) : null;
+    info.innerHTML = `<b>${fmtKm(d / 1000)} km</b>${Number.isNaN(p.ele) ? "" : ` · ${Math.round(p.ele)} m`}${pente === null ? "" : ` · ${pente > 0 ? "+" : pente < 0 ? "−" : ""}${Math.abs(pente)} %`}`;
+    info.hidden = false;
+    const cr = conteneur.getBoundingClientRect(), demi = info.offsetWidth / 2;
+    info.style.left = `${Math.max(demi + 4, Math.min(cr.width - demi - 4, r.left - cr.left + x * k))}px`;
+    onPoint(p);
+  };
+  const cacher = () => {
+    conteneur.querySelector(".prof-curseur")?.setAttribute("visibility", "hidden");
+    const info = conteneur.querySelector(".prof-info"); if (info) info.hidden = true;
+    onPoint(null);
+  };
+  conteneur.addEventListener("pointermove", montrer);
+  conteneur.addEventListener("pointerdown", montrer);
+  conteneur.addEventListener("pointerleave", cacher);
+}
 
 // Photos sur la fiche : celles du parcours (galerie), sinon une photo d'illustration de la zone, clairement signalée.
 function galerie(r) {
@@ -826,8 +875,25 @@ async function renderRoute() {
     });
   }
 
+  // point qui suit la souris sur le profil
+  const curseur = L.circleMarker([0, 0], { radius: 8, color: "#ffffff", weight: 3, fillColor: "#26331c", fillOpacity: 1, interactive: false, className: "carte-curseur" });
+  let ptsProfil = null;
+  brancherProfil(document.getElementById("profile"), () => ptsProfil, (p) => {
+    if (!p) { curseur.remove(); return; }
+    curseur.setLatLng([p.lat, p.lon]);
+    if (!map.hasLayer(curseur)) curseur.addTo(map);
+    curseur.bringToFront();
+  });
+  // ordre d'affichage : liaisons en pointillés dessous, trace seule en orange, puis départ/arrivée et curseur
+  const ordonner = () => {
+    coucheTrace.eachLayer((l) => l.bringToFront());
+    marqueurs.eachLayer((l) => l.bringToFront());
+    if (map.hasLayer(curseur)) curseur.bringToFront();
+  };
+
   const dessiner = (premier = false) => {
     const pts = vue === "seule" ? seule : complet;
+    ptsProfil = pts;
     const ll = vue === "seule" ? llS : llC;
     const x = version(r, vue), d = difficulte(x);
     document.getElementById("statrow").innerHTML = `
@@ -857,6 +923,8 @@ async function renderRoute() {
     const b = L.latLngBounds(ll);
     if (vue === "acces" && v?.depart) [v.depart, v.arrivee].forEach((g) => b.extend([g.lat, g.lon]));
     premier ? map.fitBounds(b, { padding: [20, 20] }) : map.flyToBounds(b, { padding: [20, 20], duration: 0.6 });
+    // au premier affichage, les couches n'entrent dans la carte qu'à son chargement : on les remet dans l'ordre après
+    map.whenReady(ordonner);
   };
   const choisir = (nv) => {
     if (nv === vue) return;
