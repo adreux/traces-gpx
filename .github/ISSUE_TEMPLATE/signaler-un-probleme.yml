@@ -1,0 +1,31 @@
+name: Signaler un problème sur un parcours
+description: Chemin fermé ou privé, erreur de tracé, gare, ou demande de retrait d'une trace.
+title: "[Signalement] "
+labels: ["signalement"]
+body:
+  - type: input
+    id: parcours
+    attributes:
+      label: Parcours concerné
+      description: Nom ou adresse de la fiche sur Traces GPX.
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type de problème
+      options:
+        - Chemin fermé, privé ou interdit
+        - Erreur dans le tracé, la distance ou le dénivelé
+        - Gare ou accès en train
+        - Demande de retrait (organisateur, propriétaire, auteur du tracé)
+        - Autre
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Détails
+      description: Où exactement (km, lieu-dit), depuis quand, et toute source utile (panneau, arrêté, site de l'organisateur…).
+    validations:
+      required: true

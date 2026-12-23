@@ -1,0 +1,85 @@
+name: Proposer un parcours
+description: Partage une trace trail accessible en train depuis Paris. Elle est vérifiée avant d'être publiée sur Traces GPX.
+title: "[Parcours] "
+labels: ["proposition"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de proposer un parcours ! Avant publication, chaque trace est vérifiée :
+        elle doit suivre des chemins ouverts à pied (OpenStreetMap et IGN), partir d'une gare ou y revenir,
+        et son dénivelé est recalculé sur l'altimétrie IGN. Le parcours publié te cite comme source.
+
+        **Pas de données personnelles** : évite une trace qui part de chez toi. Les heures, la fréquence
+        cardiaque et les autres données de montre sont retirées du GPX avant publication.
+  - type: input
+    id: nom
+    attributes:
+      label: Nom du parcours
+      placeholder: "Ex. : Buttes du Parisis, boucle de 25 km depuis Cormeilles"
+    validations:
+      required: true
+  - type: textarea
+    id: gpx
+    attributes:
+      label: Trace GPX
+      description: >-
+        GitHub n'accepte pas l'extension .gpx : glisse ici ton fichier compressé en .zip
+        (ou renommé en .xml), ou colle un lien public vers la trace (Strava, Garmin Connect,
+        Trace de Trail, VisuGPX…).
+      placeholder: Glisse le fichier ici ou colle le lien
+    validations:
+      required: true
+  - type: input
+    id: gare-depart
+    attributes:
+      label: Gare de départ
+      placeholder: "Ex. : Cormeilles-en-Parisis (Transilien J)"
+    validations:
+      required: true
+  - type: input
+    id: gare-arrivee
+    attributes:
+      label: Gare d'arrivée (si différente)
+      placeholder: Laisse vide pour une boucle
+  - type: dropdown
+    id: origine
+    attributes:
+      label: D'où vient le tracé ?
+      options:
+        - C'est mon propre parcours
+        - Le tracé d'une course (précise laquelle ci-dessous)
+        - Un itinéraire balisé (GR, PR, fédération…)
+        - Autre (précise ci-dessous)
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Course, organisateur ou source du tracé
+      description: Obligatoire pour un tracé de course ou un itinéraire balisé, pour créditer son auteur.
+      placeholder: "Ex. : Les 40 Bosses, association Saint-Leu-Outdoor"
+  - type: dropdown
+    id: teste
+    attributes:
+      label: L'as-tu couru ?
+      options:
+        - Oui, récemment (moins de 6 mois)
+        - Oui, il y a plus de 6 mois
+        - Non, pas encore
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Ce qu'il faut savoir
+      description: Terrain, passages techniques ou boueux, points d'eau, saison idéale, ce qui vaut le détour…
+  - type: checkboxes
+    id: accords
+    attributes:
+      label: Avant d'envoyer
+      options:
+        - label: J'ai le droit de partager cette trace (c'est la mienne, ou sa source en autorise le partage) et j'accepte qu'elle soit publiée sur Traces GPX en me citant.
+          required: true
+        - label: La trace ne part pas de chez moi et ne passe, à ma connaissance, que par des chemins ouverts au public.
+          required: true

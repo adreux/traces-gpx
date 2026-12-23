@@ -4,6 +4,35 @@
 // Un parcours couru par Amaury porte "teste": true et "teste_le" : il reçoit le badge vert TESTÉ.
 
 const fmtKm = (km) => km.toLocaleString("fr-FR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+// ——— participation : propositions et signalements par formulaires GitHub, commentaires par giscus (Discussions GitHub) ———
+const REPO = "adreux/traces-gpx";
+const URL_PROPOSER = `https://github.com/${REPO}/issues/new?template=proposer-un-parcours.yml`;
+const urlSignaler = (r) => `https://github.com/${REPO}/issues/new?template=signaler-un-probleme.yml` +
+  `&title=${encodeURIComponent(`[Signalement] ${r.titre}`)}&parcours=${encodeURIComponent(`${r.titre} — ${location.origin}${location.pathname}?id=${r.id}`)}`;
+// giscus : les commentaires d'une fiche vivent dans une discussion GitHub nommée d'après l'id du parcours.
+// categoryId vide = commentaires pas encore branchés (Discussions ou application giscus pas encore installées).
+const GISCUS = { repoId: "R_kgDOVrmBEw", category: "", categoryId: "" };
+
+function commentaires(r) {
+  const zone = document.querySelector("#commentaires .giscus");
+  if (!zone || !GISCUS.categoryId) return;
+  const s = document.createElement("script");
+  Object.entries({
+    src: "https://giscus.app/client.js", "data-repo": REPO, "data-repo-id": GISCUS.repoId,
+    "data-category": GISCUS.category, "data-category-id": GISCUS.categoryId,
+    "data-mapping": "specific", "data-term": r.id, "data-strict": "1",
+    "data-reactions-enabled": "1", "data-emit-metadata": "0", "data-input-position": "top",
+    "data-theme": "preferred_color_scheme", "data-lang": "fr", "data-loading": "lazy", crossorigin: "anonymous",
+  }).forEach(([k, v]) => s.setAttribute(k, v));
+  s.async = true;
+  zone.appendChild(s);
+  // si giscus signale une erreur d'installation, on masque le bloc plutôt que d'afficher un message technique
+  addEventListener("message", (e) => {
+    if (e.origin !== "https://giscus.app" || typeof e.data !== "object" || !e.data?.giscus?.error) return;
+    if (/install/i.test(e.data.giscus.error)) zone.hidden = true;
+  });
+}
 const fmtDate = (iso) =>
   new Date(iso + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
 const fmtM = (m) => (m < 1000 ? `${Math.round(m / 10) * 10} m` : `${fmtKm(m / 1000)} km`);
@@ -845,7 +874,14 @@ async function renderRoute() {
     <div class="actions" style="margin-top:16px">${deux
       ? `<a class="btn primary" href="${esc(r.gpx_sans_liaison)}" download>⬇ GPX trace seule</a><a class="btn primary" href="${esc(r.gpx)}" download>⬇ GPX trace + accès en train</a>`
       : `<a class="btn primary" href="${esc(r.gpx)}" download>⬇ Télécharger le GPX</a>`}</div>
-    <div id="pentes"></div>`;
+    <div id="pentes"></div>
+    <section class="panel commentaires" id="commentaires">
+      <h3>Commentaires</h3>
+      <p class="meta">État des chemins, boue, passage fermé, variante conseillée : partage ce que tu as vu sur le terrain${GISCUS.categoryId ? " (il faut un compte GitHub pour écrire)" : ""}.</p>
+      ${GISCUS.categoryId ? `<div class="giscus"></div>` : `<p class="meta">Les commentaires arrivent bientôt sur les fiches.</p>`}
+      <p class="signaler"><a href="${esc(urlSignaler(r))}" target="_blank" rel="noopener">Signaler un problème sur ce parcours ou demander le retrait de la trace</a></p>
+    </section>`;
+  commentaires(r);
 
   const complet = parseGpx(await (await fetch(r.gpx)).text());
   const seule = deux ? parseGpx(await (await fetch(r.gpx_sans_liaison)).text()) : complet;

@@ -457,3 +457,11 @@ body:not(.home) footer.site { margin-top: 50px; }
   .pentes tbody th { width: 34%; }
 }
 @media (max-width: 600px) { .pentes .num { white-space: nowrap; } .pentes tbody th { width: auto; } }
+
+/* ——— participation ——— */
+.commentaires { margin-top: 20px; }
+.commentaires .giscus { margin-top: 12px; }
+.commentaires .signaler { margin: 14px 0 0; font-size: 14px; }
+.commentaires .signaler a { color: var(--muted); }
+.commentaires .signaler a:hover { color: var(--moss); }
+nav a.proposer { font-weight: 800; border: 1.5px solid currentColor; border-radius: 999px; padding: 3px 12px; }
