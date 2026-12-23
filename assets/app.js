@@ -382,6 +382,39 @@ async function renderIndex() {
 
   const layers = new Map();
   const garesLayer = L.layerGroup().addTo(map);
+
+  // nom du parcours au survol : une bulle cliquable qui mène à la fiche. Elle s'ouvre là où la souris arrive
+  // sur le tracé et ne bouge plus (elle ne suit la souris que si celle-ci s'en éloigne nettement le long du tracé),
+  // pour qu'on puisse l'atteindre ; elle se ferme peu après qu'on a quitté le tracé et la bulle.
+  const tip = L.tooltip({ direction: "top", offset: [0, -8], className: "trace-tip", interactive: true, opacity: 1 });
+  let tipId = null, tipTimer = null, tipBranche = false;
+  const garderTip = () => clearTimeout(tipTimer);
+  const fermerTip = (delai = 400) => {
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(() => {
+      map.closeTooltip(tip);
+      if (tipId) highlight(tipId, false);
+      tipId = null;
+    }, delai);
+  };
+  const ouvrirTip = (r, href, latlng) => {
+    garderTip();
+    if (tipId === r.id && map.hasLayer(tip)) return;          // même parcours, bulle déjà ouverte : on ne la déplace pas
+    if (tipId && tipId !== r.id) highlight(tipId, false);
+    tipId = r.id;
+    highlight(r.id, true);
+    tip.setContent(`<a href="${href}">${esc(r.titre)}<span class="tip-go" aria-hidden="true">→</span></a>`);
+    tip.setLatLng(latlng);
+    if (!map.hasLayer(tip)) map.openTooltip(tip);
+    if (!tipBranche) {
+      const el = tip.getElement();
+      L.DomEvent.on(el, "mouseenter", garderTip);
+      L.DomEvent.on(el, "mouseleave", () => fermerTip());
+      tipBranche = true;
+    }
+  };
+  map.on("popupopen", () => fermerTip(0));
+
   all.forEach((r) => {
     if (!r.v?.trace?.length) return;
     const color = css(STATUT_COULEUR[r.v.statut].slice(4, -1)) || "#888";
@@ -394,9 +427,12 @@ async function renderIndex() {
       <a href="${href}">Voir le parcours →</a></div>`;
     [line, start].forEach((l) => {
       l.bindPopup(popup);
-      l.bindTooltip(esc(r.titre), { sticky: true, direction: "top", className: "trace-tip" });
-      l.on("mouseover", () => highlight(r.id, true));
-      l.on("mouseout", () => highlight(r.id, false));
+      l.on("mouseover", (e) => ouvrirTip(r, href, e.latlng));
+      l.on("mousemove", (e) => {
+        if (tipId !== r.id || !map.hasLayer(tip)) return;
+        if (e.containerPoint.distanceTo(map.latLngToContainerPoint(tip.getLatLng())) > 90) tip.setLatLng(e.latlng);
+      });
+      l.on("mouseout", () => fermerTip());
       l.on("click", () => {
         const el = list.querySelector(`[data-id="${CSS.escape(r.id)}"]`);
         if (el) { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1200); }

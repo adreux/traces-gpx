@@ -242,7 +242,10 @@ footer.site a { color: #fff; }
 .ring-label { font: 700 11px/16px "Manrope", sans-serif; color: var(--moss); text-align: center; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; }
 .paris-pin span { display: inline-block; font: 800 13px/1 "Manrope", sans-serif; background: var(--forest); color: #fff; padding: 6px 10px; border-radius: 999px; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
 .gare-pin span { display: inline-block; white-space: nowrap; font: 700 11px/1 "Manrope", sans-serif; background: #fff; color: #1d2617; border: 1.5px solid var(--forest); border-radius: 999px; padding: 4px 8px 4px 5px; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
-.trace-tip { font: 700 13px "Manrope", sans-serif; }
+.trace-tip { font: 700 13px "Manrope", sans-serif; padding: 0; }
+.trace-tip a { display: block; padding: 6px 10px; color: var(--ink); text-decoration: none; cursor: pointer; }
+.trace-tip a:hover, .trace-tip a:focus-visible { color: var(--moss); text-decoration: underline; }
+.trace-tip .tip-go { margin-left: 6px; color: var(--moss); }
 .pop { font: 14px/1.45 "Manrope", sans-serif; }
 .pop b { font-size: 15px; }
 .pop a { font-weight: 800; color: var(--moss); }
@@ -252,6 +255,9 @@ footer.site a { color: #fff; }
 @media (prefers-color-scheme: dark) {
   .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--card); color: var(--ink); }
   .leaflet-bar a, .leaflet-control-layers { background: var(--card); color: var(--ink); border-color: var(--line); }
+  .leaflet-tooltip.trace-tip { background: var(--card); border-color: var(--line); }
+  .leaflet-tooltip-top.trace-tip::before { border-top-color: var(--card); }
+  .trace-tip a:hover, .trace-tip a:focus-visible, .trace-tip .tip-go { color: var(--green); }
 }
 
 /* ——— page parcours ——— */
