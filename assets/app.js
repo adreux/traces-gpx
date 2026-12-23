@@ -442,14 +442,15 @@ async function renderIndex() {
       tipBranche = true;
     }
   };
-  map.on("popupopen", () => fermerTip(0));
+  map.on("popupopen", (e) => { fermerTip(0); epingler(e.popup._source?.options?.routeId || null); });
+  map.on("popupclose", (e) => { if (epingle && e.popup._source?.options?.routeId === epingle) epingler(null); });
 
   all.forEach((r) => {
     if (!r.v?.trace?.length) return;
     const color = css(STATUT_COULEUR[r.v.statut].slice(4, -1)) || "#888";
-    const halo = L.polyline(r.v.trace, { color: dark ? "#000" : "#fff", weight: 7, opacity: 0.95, interactive: false });
-    const line = L.polyline(r.v.trace, { color, weight: 4, opacity: 0.95 });
-    const start = L.circleMarker(r.v.trace[0], { radius: 5, color: dark ? "#000" : "#fff", weight: 2, fillColor: color, fillOpacity: 1 });
+    const halo = L.polyline(r.v.trace, { color: dark ? "#000" : "#fff", weight: 7, opacity: 0.95, interactive: false, className: "trace" });
+    const line = L.polyline(r.v.trace, { color, weight: 4, opacity: 0.95, className: "trace", routeId: r.id });
+    const start = L.circleMarker(r.v.trace[0], { radius: 5, color: dark ? "#000" : "#fff", weight: 2, fillColor: color, fillOpacity: 1, className: "trace", routeId: r.id });
     const href = `parcours.html?id=${encodeURIComponent(r.id)}`;
     const popup = `<div class="pop"><a class="pop-titre" href="${href}">${esc(r.titre)}</a>${fmtKm(r.distance_km)} km · ${Math.round(r.dplus_m)} m D+<br>
       <span class="meta">${esc(r.v.statut_libelle)}${r.teste ? " · ✓ testé" : ""}</span><br>
@@ -468,18 +469,50 @@ async function renderIndex() {
       });
     });
     const group = L.featureGroup([halo, line, start]);
-    layers.set(r.id, { group, line, halo, color });
+    layers.set(r.id, { group, line, halo, start, color });
   });
 
-  function highlight(id, on) {
+  // Mise en avant d'un parcours (focus + contexte) : les autres tracés s'estompent, le parcours actif passe devant,
+  // plus épais, cerclé de sombre (de clair en mode sombre), avec son départ et son arrivée.
+  // Deux sources : le survol (tracé ou fiche de la liste) et la bulle ouverte (clic ou « Voir sur la carte »),
+  // qui garde son parcours en avant jusqu'à sa fermeture. Le survol l'emporte.
+  let survol = null, epingle = null, actif = null;
+  const reperes = L.layerGroup().addTo(map);
+  const mapEl = map.getContainer();
+  function styler(id, on) {
     const l = layers.get(id);
     if (l && map.hasLayer(l.group)) {
-      l.line.setStyle({ weight: on ? 7 : 4 });
-      l.halo.setStyle({ weight: on ? 11 : 7 });
+      l.line.setStyle({ weight: on ? 6 : 4, opacity: on ? 1 : 0.95 });
+      l.halo.setStyle({ weight: on ? 12 : 7, color: on ? (dark ? "#fff" : css("--ink") || "#1d2617") : (dark ? "#000" : "#fff"), opacity: on ? 1 : 0.95 });
+      [l.halo, l.line, l.start].forEach((x) => x.getElement()?.classList.toggle("actif", on));
       if (on) l.group.bringToFront();
     }
     list.querySelector(`[data-id="${CSS.escape(id)}"]`)?.classList.toggle("hover", on);
   }
+  function majFocus() {
+    const nouveau = survol || epingle;
+    if (nouveau !== actif) {
+      if (actif) styler(actif, false);
+      actif = nouveau;
+      if (actif) styler(actif, true);
+    } else if (actif) styler(actif, true);   // couches recréées entre-temps (filtres) : on réapplique
+    mapEl.classList.toggle("focus", !!actif && !!layers.get(actif) && map.hasLayer(layers.get(actif).group));
+    reperes.clearLayers();
+    const r = actif && all.find((x) => x.id === actif);
+    if (r?.v?.trace?.length && map.hasLayer(layers.get(actif).group)) {
+      const t = r.v.trace, a = t[0], b = t.at(-1);
+      const boucle = map.distance(a, b) < 150;
+      L.circleMarker(a, { radius: 8, color: dark ? "#fff" : "#1d2617", weight: 3, fillColor: "#ffffff", fillOpacity: 1, interactive: false, pane: "markerPane" })
+        .bindTooltip(boucle ? "Départ et arrivée" : "Départ", { direction: "top", offset: [0, -8] }).addTo(reperes);
+      if (!boucle) L.circleMarker(b, { radius: 8, color: dark ? "#fff" : "#1d2617", weight: 3, fillColor: "#e2622b", fillOpacity: 1, interactive: false, pane: "markerPane" }).addTo(reperes);
+    }
+  }
+  function highlight(id, on) {
+    if (on) survol = id;
+    else if (survol === id) survol = null;
+    majFocus();
+  }
+  function epingler(id) { epingle = id; majFocus(); }
 
   // gares de départ et d'arrivée des parcours affichés, visibles quand on zoome
   function drawGares(routes) {
@@ -555,6 +588,7 @@ async function renderIndex() {
     // carte : seules les traces retenues par les filtres (la carte elle-même ne filtre pas sa propre vue)
     const ids = new Set(shownOnMap.map((r) => r.id));
     layers.forEach((l, id) => (ids.has(id) ? l.group.addTo(map) : l.group.remove()));
+    majFocus();
     drawGares(shownOnMap);
     // recadrer la carte quand la recherche change, sans perdre Paris de vue quand tout est affiché
     const key = [...ids].sort().join(",");

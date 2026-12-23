@@ -140,6 +140,8 @@ body:not(.home) .topbar { border-bottom: 1px solid var(--line); }
 
 .explore { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 22px; align-items: start; margin-bottom: 30px; }
 .map-col { position: sticky; top: 14px; }
+#bigmap path.trace { transition: opacity 0.18s ease; }
+#bigmap.focus path.trace:not(.actif) { opacity: 0.16; }
 #bigmap { height: calc(100vh - 92px); min-height: 460px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--sage); z-index: 0; box-shadow: var(--shadow); }
 .map-tools { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; padding: 10px 4px 0; font-size: 13px; color: var(--muted); }
 .check { display: inline-flex; gap: 8px; align-items: center; font-weight: 600; color: var(--ink); cursor: pointer; }
